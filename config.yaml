@@ -14,9 +14,12 @@ retention_offer:
   save_rate: 0.20
 
   # Months of extra billing we credit to a saved customer.
-  # customer_value = monthly_charges * months_of_value
-  # This is revenue, not profit: the dataset has no margin information.
   months_of_value: 12
+
+  # Share of each billed dollar left after the cost of serving the customer (0 to 1).
+  # Turns revenue into profit:
+  # customer_value = monthly_charges * months_of_value * gross_margin
+  gross_margin: 0.50
 
 sensitivity:
   # Alternative values used to check how much the targeting answer moves
@@ -49,7 +52,9 @@ experiment:
   mde_options: [0.03, 0.05, 0.08]
 
   # Length of the outcome window for the primary metric, in days.
-  outcome_window_days: 90
+  # 30 days matches the Kaggle description of Churn ("left within the last month"),
+  # so the model's churn rate can be the baseline without extrapolating it.
+  outcome_window_days: 30
 
   # Seed for the SIMULATED experiment.
   simulation_seed: 42
