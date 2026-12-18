@@ -47,6 +47,32 @@ These are patterns, not causes. Customers who already plan to stay may be the on
 
 ## Model results
 
+Measured on 1,409 customers the model never saw. The base churn rate there is 26.5%.
+
+| Customers contacted | Churners among them (precision) | 95% interval | Share of all churners reached (recall) | Lift over random |
+|---|---|---|---|---|
+| Riskiest 10% (141) | 78.0% | 70.5% to 84.1% | 29.4% | 2.9x |
+| Riskiest 20% (282) | 65.6% | 59.9% to 70.9% | 49.5% | 2.5x |
+| Riskiest 30% (423) | 59.8% | 55.1% to 64.4% | 67.6% | 2.3x |
+
+ROC-AUC is 0.849 and PR-AUC is 0.675.
+
+![Share of churners reached by share of customers contacted](outputs/figures/model_gains.png)
+
+**Why logistic regression.** Tuned gradient boosting did not beat it in cross-validation (PR-AUC 0.661 against 0.665), so the simpler model was kept. The choice was made on training data only. On the test set the two are nearly identical.
+
+**Can the probabilities be trusted?** The targeting step multiplies them by money, so this matters more than ranking.
+
+- The first version looked well calibrated overall but hid a problem. It predicted 46.2% churn for customers in their first month or less, and the actual rate was 60.7%. It assumed risk changes in a straight line with tenure, when it really drops fast early on.
+- Using the log of tenure raised that prediction to 57.4% and improved ranking too.
+- Standard recalibration (sigmoid and isotonic) gave no meaningful improvement after that, so none is applied.
+- On the test set, predicted and actual churn differ by 2.3 points on average across ten risk groups. The riskiest group was predicted at 76.3% and churned at 78.0%.
+- Some error remains for very new customers. At 2 to 3 months of tenure the model predicts 57.3% and the actual rate is 49.4%, from only 85 test customers. Cross-validation shows the same direction (53.7% against 49.6%).
+
+![Predicted risk against actual churn](outputs/figures/model_calibration.png)
+
+**What the model relies on.** Tenure matters most, then internet type and contract type. Everything else adds little once those are known. Monthly charges add almost nothing, because the bill is mostly determined by the services a customer has. Importance shows what helps prediction, not what causes churn.
+
 ## Targeting ROI
 
 ## Experiment plan
