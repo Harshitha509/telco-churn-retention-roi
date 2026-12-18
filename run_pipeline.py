@@ -1,7 +1,7 @@
 """Run the whole project from raw CSV to results with one command.
 
-Built so far: ingest -> dbt -> data summary -> churn drivers -> model -> targeting
--> experiment. Later steps are added as they are built.
+ingest -> dbt -> data summary -> churn drivers -> model -> targeting -> experiment
+-> dashboard data
 """
 
 import json
@@ -15,6 +15,7 @@ from src.data_summary import summarize_data
 from src.drivers import load_features, save_driver_charts, summarize_drivers
 from src.experiment import design_experiment
 from src.experiment_charts import sample_size_chart
+from src.export import export_dashboard_data
 from src.ingest import load_raw_csv
 from src.model_charts import save_model_charts
 from src.targeting import analyze_targeting, profit_curve
@@ -86,6 +87,9 @@ def main() -> None:
     save_results("experiment", experiment, paths["results"])
     sample_size_chart(experiment, paths["figures"] / "experiment_sample_size.png")
     print(f"SIMULATED test decision: {experiment['simulated_test']['decision']}")
+
+    export_dashboard_data(paths["results"], config, paths["app_data"])
+    print("Dashboard data exported")
 
 
 if __name__ == "__main__":

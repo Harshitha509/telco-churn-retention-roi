@@ -1,0 +1,1294 @@
+{
+  "results": {
+    "data": {
+      "customers": 7043,
+      "churned_customers": 1869,
+      "churn_rate": 0.2654,
+      "blank_total_charges": 11,
+      "zero_tenure_customers": 11,
+      "zero_tenure_churned": 0
+    },
+    "drivers": {
+      "overall_churn_rate": 0.26537,
+      "month_to_month_share_of_customers": 0.550192,
+      "month_to_month_share_of_churn": 0.8855,
+      "monthly_charges_total": 456116.6,
+      "monthly_charges_of_churned": 139130.85,
+      "by_contract": [
+        {
+          "group": "Month-to-month",
+          "customers": 3875,
+          "churned": 1655,
+          "churn_rate": 0.427097
+        },
+        {
+          "group": "One year",
+          "customers": 1473,
+          "churned": 166,
+          "churn_rate": 0.112695
+        },
+        {
+          "group": "Two year",
+          "customers": 1695,
+          "churned": 48,
+          "churn_rate": 0.028319
+        }
+      ],
+      "by_tenure": [
+        {
+          "group": "0-12 months",
+          "customers": 2186,
+          "churned": 1037,
+          "churn_rate": 0.474382
+        },
+        {
+          "group": "13-24 months",
+          "customers": 1024,
+          "churned": 294,
+          "churn_rate": 0.287109
+        },
+        {
+          "group": "25-48 months",
+          "customers": 1594,
+          "churned": 325,
+          "churn_rate": 0.20389
+        },
+        {
+          "group": "49+ months",
+          "customers": 2239,
+          "churned": 213,
+          "churn_rate": 0.095132
+        }
+      ],
+      "by_payment_method": [
+        {
+          "group": "Bank transfer (automatic)",
+          "customers": 1544,
+          "churned": 258,
+          "churn_rate": 0.167098
+        },
+        {
+          "group": "Credit card (automatic)",
+          "customers": 1522,
+          "churned": 232,
+          "churn_rate": 0.152431
+        },
+        {
+          "group": "Electronic check",
+          "customers": 2365,
+          "churned": 1071,
+          "churn_rate": 0.452854
+        },
+        {
+          "group": "Mailed check",
+          "customers": 1612,
+          "churned": 308,
+          "churn_rate": 0.191067
+        }
+      ],
+      "by_internet_service": [
+        {
+          "group": "DSL",
+          "customers": 2421,
+          "churned": 459,
+          "churn_rate": 0.189591
+        },
+        {
+          "group": "Fiber optic",
+          "customers": 3096,
+          "churned": 1297,
+          "churn_rate": 0.418928
+        },
+        {
+          "group": "No",
+          "customers": 1526,
+          "churned": 113,
+          "churn_rate": 0.07405
+        }
+      ],
+      "by_tenure_month_to_month": [
+        {
+          "group": "0-12 months",
+          "customers": 1994,
+          "churned": 1024,
+          "churn_rate": 0.513541
+        },
+        {
+          "group": "13-24 months",
+          "customers": 737,
+          "churned": 278,
+          "churn_rate": 0.377205
+        },
+        {
+          "group": "25-48 months",
+          "customers": 802,
+          "churned": 264,
+          "churn_rate": 0.329177
+        },
+        {
+          "group": "49+ months",
+          "customers": 342,
+          "churned": 89,
+          "churn_rate": 0.260234
+        }
+      ],
+      "by_tenure_longer_contract": [
+        {
+          "group": "0-12 months",
+          "customers": 192,
+          "churned": 13,
+          "churn_rate": 0.067708
+        },
+        {
+          "group": "13-24 months",
+          "customers": 287,
+          "churned": 16,
+          "churn_rate": 0.055749
+        },
+        {
+          "group": "25-48 months",
+          "customers": 792,
+          "churned": 61,
+          "churn_rate": 0.07702
+        },
+        {
+          "group": "49+ months",
+          "customers": 1897,
+          "churned": 124,
+          "churn_rate": 0.065366
+        }
+      ],
+      "by_payment_method_month_to_month": [
+        {
+          "group": "Bank transfer (automatic)",
+          "customers": 589,
+          "churned": 201,
+          "churn_rate": 0.341256
+        },
+        {
+          "group": "Credit card (automatic)",
+          "customers": 543,
+          "churned": 178,
+          "churn_rate": 0.327808
+        },
+        {
+          "group": "Electronic check",
+          "customers": 1850,
+          "churned": 994,
+          "churn_rate": 0.537297
+        },
+        {
+          "group": "Mailed check",
+          "customers": 893,
+          "churned": 282,
+          "churn_rate": 0.315789
+        }
+      ],
+      "by_internet_service_month_to_month": [
+        {
+          "group": "DSL",
+          "customers": 1223,
+          "churned": 394,
+          "churn_rate": 0.322159
+        },
+        {
+          "group": "Fiber optic",
+          "customers": 2128,
+          "churned": 1162,
+          "churn_rate": 0.546053
+        },
+        {
+          "group": "No",
+          "customers": 524,
+          "churned": 99,
+          "churn_rate": 0.188931
+        }
+      ],
+      "internet_customers_churn_rate": 0.318289,
+      "by_add_on_count_internet_only": [
+        {
+          "group": "0",
+          "customers": 693,
+          "churned": 362,
+          "churn_rate": 0.522367
+        },
+        {
+          "group": "1",
+          "customers": 966,
+          "churned": 442,
+          "churn_rate": 0.457557
+        },
+        {
+          "group": "2",
+          "customers": 1033,
+          "churned": 370,
+          "churn_rate": 0.35818
+        },
+        {
+          "group": "3",
+          "customers": 1118,
+          "churned": 306,
+          "churn_rate": 0.273703
+        },
+        {
+          "group": "4",
+          "customers": 852,
+          "churned": 190,
+          "churn_rate": 0.223005
+        },
+        {
+          "group": "5",
+          "customers": 571,
+          "churned": 71,
+          "churn_rate": 0.124343
+        },
+        {
+          "group": "6",
+          "customers": 284,
+          "churned": 15,
+          "churn_rate": 0.052817
+        }
+      ],
+      "by_add_on_internet_only": [
+        {
+          "add_on": "Online security",
+          "customers_with": 2019,
+          "customers_without": 3498,
+          "churn_rate_with": 0.146112,
+          "churn_rate_without": 0.417667
+        },
+        {
+          "add_on": "Tech support",
+          "customers_with": 2044,
+          "customers_without": 3473,
+          "churn_rate_with": 0.151663,
+          "churn_rate_without": 0.416355
+        },
+        {
+          "add_on": "Online backup",
+          "customers_with": 2429,
+          "customers_without": 3088,
+          "churn_rate_with": 0.215315,
+          "churn_rate_without": 0.399288
+        },
+        {
+          "add_on": "Device protection",
+          "customers_with": 2422,
+          "customers_without": 3095,
+          "churn_rate_with": 0.225021,
+          "churn_rate_without": 0.391276
+        },
+        {
+          "add_on": "Streaming movies",
+          "customers_with": 2732,
+          "customers_without": 2785,
+          "churn_rate_with": 0.299414,
+          "churn_rate_without": 0.336804
+        },
+        {
+          "add_on": "Streaming TV",
+          "customers_with": 2707,
+          "customers_without": 2810,
+          "churn_rate_with": 0.300702,
+          "churn_rate_without": 0.335231
+        }
+      ]
+    },
+    "model": {
+      "train_customers": 5634,
+      "test_customers": 1409,
+      "test_churn_rate": 0.265436,
+      "chosen_model": "logistic_regression",
+      "chosen_calibration": "none",
+      "boosting_settings": {
+        "l2_regularization": 5,
+        "learning_rate": 0.1,
+        "max_iter": 100,
+        "max_leaf_nodes": 4
+      },
+      "cross_validation": {
+        "logistic_linear_tenure": {
+          "roc_auc": 0.842776,
+          "pr_auc": 0.645016,
+          "log_loss": 0.419667,
+          "brier": 0.136166,
+          "calibration_gap": 0.010554,
+          "calibration_intercept": -0.012107,
+          "calibration_slope": 0.980179,
+          "top": [
+            {
+              "fraction": 0.1,
+              "customers": 563,
+              "churners_caught": 417,
+              "precision": 0.740675,
+              "precision_ci_low": 0.702928,
+              "precision_ci_high": 0.77516,
+              "recall": 0.27893,
+              "lift": 2.791279
+            },
+            {
+              "fraction": 0.2,
+              "customers": 1127,
+              "churners_caught": 759,
+              "precision": 0.673469,
+              "precision_ci_low": 0.645542,
+              "precision_ci_high": 0.700218,
+              "recall": 0.507692,
+              "lift": 2.538011
+            },
+            {
+              "fraction": 0.3,
+              "customers": 1690,
+              "churners_caught": 994,
+              "precision": 0.588166,
+              "precision_ci_low": 0.564527,
+              "precision_ci_high": 0.611405,
+              "recall": 0.664883,
+              "lift": 2.216539
+            }
+          ]
+        },
+        "logistic_regression": {
+          "roc_auc": 0.849662,
+          "pr_auc": 0.665431,
+          "log_loss": 0.411396,
+          "brier": 0.133068,
+          "calibration_gap": 0.013596,
+          "calibration_intercept": -0.011246,
+          "calibration_slope": 0.980747,
+          "top": [
+            {
+              "fraction": 0.1,
+              "customers": 563,
+              "churners_caught": 432,
+              "precision": 0.767318,
+              "precision_ci_low": 0.730675,
+              "precision_ci_high": 0.800338,
+              "recall": 0.288963,
+              "lift": 2.891685
+            },
+            {
+              "fraction": 0.2,
+              "customers": 1127,
+              "churners_caught": 782,
+              "precision": 0.693878,
+              "precision_ci_low": 0.666349,
+              "precision_ci_high": 0.720089,
+              "recall": 0.523077,
+              "lift": 2.61492
+            },
+            {
+              "fraction": 0.3,
+              "customers": 1690,
+              "churners_caught": 1013,
+              "precision": 0.599408,
+              "precision_ci_low": 0.575846,
+              "precision_ci_high": 0.62252,
+              "recall": 0.677592,
+              "lift": 2.258907
+            }
+          ]
+        },
+        "gradient_boosting": {
+          "roc_auc": 0.848738,
+          "pr_auc": 0.661196,
+          "log_loss": 0.412501,
+          "brier": 0.133731,
+          "calibration_gap": 0.010172,
+          "calibration_intercept": 0.016365,
+          "calibration_slope": 1.027148,
+          "top": [
+            {
+              "fraction": 0.1,
+              "customers": 563,
+              "churners_caught": 419,
+              "precision": 0.744227,
+              "precision_ci_low": 0.706617,
+              "precision_ci_high": 0.778527,
+              "recall": 0.280268,
+              "lift": 2.804667
+            },
+            {
+              "fraction": 0.2,
+              "customers": 1127,
+              "churners_caught": 757,
+              "precision": 0.671695,
+              "precision_ci_low": 0.643735,
+              "precision_ci_high": 0.698488,
+              "recall": 0.506355,
+              "lift": 2.531323
+            },
+            {
+              "fraction": 0.3,
+              "customers": 1690,
+              "churners_caught": 1018,
+              "precision": 0.602367,
+              "precision_ci_low": 0.578827,
+              "precision_ci_high": 0.625443,
+              "recall": 0.680936,
+              "lift": 2.270057
+            }
+          ]
+        }
+      },
+      "cross_validation_calibration": {
+        "none": {
+          "roc_auc": 0.849662,
+          "pr_auc": 0.665431,
+          "log_loss": 0.411396,
+          "brier": 0.133068,
+          "calibration_gap": 0.013596,
+          "calibration_intercept": -0.011246,
+          "calibration_slope": 0.980747,
+          "top": [
+            {
+              "fraction": 0.1,
+              "customers": 563,
+              "churners_caught": 432,
+              "precision": 0.767318,
+              "precision_ci_low": 0.730675,
+              "precision_ci_high": 0.800338,
+              "recall": 0.288963,
+              "lift": 2.891685
+            },
+            {
+              "fraction": 0.2,
+              "customers": 1127,
+              "churners_caught": 782,
+              "precision": 0.693878,
+              "precision_ci_low": 0.666349,
+              "precision_ci_high": 0.720089,
+              "recall": 0.523077,
+              "lift": 2.61492
+            },
+            {
+              "fraction": 0.3,
+              "customers": 1690,
+              "churners_caught": 1013,
+              "precision": 0.599408,
+              "precision_ci_low": 0.575846,
+              "precision_ci_high": 0.62252,
+              "recall": 0.677592,
+              "lift": 2.258907
+            }
+          ]
+        },
+        "sigmoid": {
+          "roc_auc": 0.84971,
+          "pr_auc": 0.665451,
+          "log_loss": 0.411316,
+          "brier": 0.133079,
+          "calibration_gap": 0.014802,
+          "calibration_intercept": 0.006803,
+          "calibration_slope": 1.012043,
+          "top": [
+            {
+              "fraction": 0.1,
+              "customers": 563,
+              "churners_caught": 432,
+              "precision": 0.767318,
+              "precision_ci_low": 0.730675,
+              "precision_ci_high": 0.800338,
+              "recall": 0.288963,
+              "lift": 2.891685
+            },
+            {
+              "fraction": 0.2,
+              "customers": 1127,
+              "churners_caught": 784,
+              "precision": 0.695652,
+              "precision_ci_low": 0.668161,
+              "precision_ci_high": 0.721814,
+              "recall": 0.524415,
+              "lift": 2.621608
+            },
+            {
+              "fraction": 0.3,
+              "customers": 1690,
+              "churners_caught": 1013,
+              "precision": 0.599408,
+              "precision_ci_low": 0.575846,
+              "precision_ci_high": 0.62252,
+              "recall": 0.677592,
+              "lift": 2.258907
+            }
+          ]
+        },
+        "isotonic": {
+          "roc_auc": 0.849073,
+          "pr_auc": 0.66459,
+          "log_loss": 0.423245,
+          "brier": 0.132791,
+          "calibration_gap": 0.015095,
+          "calibration_intercept": -0.046309,
+          "calibration_slope": 0.934443,
+          "top": [
+            {
+              "fraction": 0.1,
+              "customers": 563,
+              "churners_caught": 430,
+              "precision": 0.763766,
+              "precision_ci_low": 0.726965,
+              "precision_ci_high": 0.796992,
+              "recall": 0.287625,
+              "lift": 2.878298
+            },
+            {
+              "fraction": 0.2,
+              "customers": 1127,
+              "churners_caught": 778,
+              "precision": 0.690328,
+              "precision_ci_low": 0.662726,
+              "precision_ci_high": 0.716637,
+              "recall": 0.520401,
+              "lift": 2.601545
+            },
+            {
+              "fraction": 0.3,
+              "customers": 1690,
+              "churners_caught": 1007,
+              "precision": 0.595858,
+              "precision_ci_low": 0.57227,
+              "precision_ci_high": 0.619011,
+              "recall": 0.673579,
+              "lift": 2.245528
+            }
+          ]
+        }
+      },
+      "cv_calibration_by_tenure": {
+        "logistic_linear_tenure": [
+          {
+            "group": "00-01",
+            "customers": 507,
+            "predicted": 0.461917,
+            "actual": 0.607495
+          },
+          {
+            "group": "02-03",
+            "customers": 353,
+            "predicted": 0.483416,
+            "actual": 0.495751
+          },
+          {
+            "group": "04-06",
+            "customers": 331,
+            "predicted": 0.454905,
+            "actual": 0.438066
+          },
+          {
+            "group": "07-12",
+            "customers": 565,
+            "predicted": 0.410751,
+            "actual": 0.361062
+          },
+          {
+            "group": "13-24",
+            "customers": 810,
+            "predicted": 0.345133,
+            "actual": 0.288889
+          },
+          {
+            "group": "25-48",
+            "customers": 1272,
+            "predicted": 0.227139,
+            "actual": 0.205189
+          },
+          {
+            "group": "49+",
+            "customers": 1796,
+            "predicted": 0.077542,
+            "actual": 0.093541
+          }
+        ],
+        "logistic_regression": [
+          {
+            "group": "00-01",
+            "customers": 507,
+            "predicted": 0.574196,
+            "actual": 0.607495
+          },
+          {
+            "group": "02-03",
+            "customers": 353,
+            "predicted": 0.536868,
+            "actual": 0.495751
+          },
+          {
+            "group": "04-06",
+            "customers": 331,
+            "predicted": 0.453351,
+            "actual": 0.438066
+          },
+          {
+            "group": "07-12",
+            "customers": 565,
+            "predicted": 0.366951,
+            "actual": 0.361062
+          },
+          {
+            "group": "13-24",
+            "customers": 810,
+            "predicted": 0.285719,
+            "actual": 0.288889
+          },
+          {
+            "group": "25-48",
+            "customers": 1272,
+            "predicted": 0.200292,
+            "actual": 0.205189
+          },
+          {
+            "group": "49+",
+            "customers": 1796,
+            "predicted": 0.094917,
+            "actual": 0.093541
+          }
+        ],
+        "gradient_boosting": [
+          {
+            "group": "00-01",
+            "customers": 507,
+            "predicted": 0.586975,
+            "actual": 0.607495
+          },
+          {
+            "group": "02-03",
+            "customers": 353,
+            "predicted": 0.494321,
+            "actual": 0.495751
+          },
+          {
+            "group": "04-06",
+            "customers": 331,
+            "predicted": 0.435211,
+            "actual": 0.438066
+          },
+          {
+            "group": "07-12",
+            "customers": 565,
+            "predicted": 0.360114,
+            "actual": 0.361062
+          },
+          {
+            "group": "13-24",
+            "customers": 810,
+            "predicted": 0.291362,
+            "actual": 0.288889
+          },
+          {
+            "group": "25-48",
+            "customers": 1272,
+            "predicted": 0.206804,
+            "actual": 0.205189
+          },
+          {
+            "group": "49+",
+            "customers": 1796,
+            "predicted": 0.098302,
+            "actual": 0.093541
+          }
+        ]
+      },
+      "test": {
+        "roc_auc": 0.848896,
+        "pr_auc": 0.674573,
+        "log_loss": 0.410276,
+        "brier": 0.134235,
+        "calibration_gap": 0.022759,
+        "calibration_intercept": 0.007745,
+        "calibration_slope": 0.984554,
+        "top": [
+          {
+            "fraction": 0.1,
+            "customers": 141,
+            "churners_caught": 110,
+            "precision": 0.780142,
+            "precision_ci_low": 0.704857,
+            "precision_ci_high": 0.840567,
+            "recall": 0.294118,
+            "lift": 2.939091
+          },
+          {
+            "fraction": 0.2,
+            "customers": 282,
+            "churners_caught": 185,
+            "precision": 0.656028,
+            "precision_ci_low": 0.598822,
+            "precision_ci_high": 0.709041,
+            "recall": 0.494652,
+            "lift": 2.471508
+          },
+          {
+            "fraction": 0.3,
+            "customers": 423,
+            "churners_caught": 253,
+            "precision": 0.598109,
+            "precision_ci_low": 0.550706,
+            "precision_ci_high": 0.643746,
+            "recall": 0.676471,
+            "lift": 2.253303
+          }
+        ]
+      },
+      "test_gradient_boosting": {
+        "roc_auc": 0.848695,
+        "pr_auc": 0.67195,
+        "log_loss": 0.411427,
+        "brier": 0.134252,
+        "calibration_gap": 0.019013,
+        "calibration_intercept": 0.031592,
+        "calibration_slope": 1.02854,
+        "top": [
+          {
+            "fraction": 0.1,
+            "customers": 141,
+            "churners_caught": 110,
+            "precision": 0.780142,
+            "precision_ci_low": 0.704857,
+            "precision_ci_high": 0.840567,
+            "recall": 0.294118,
+            "lift": 2.939091
+          },
+          {
+            "fraction": 0.2,
+            "customers": 282,
+            "churners_caught": 184,
+            "precision": 0.652482,
+            "precision_ci_low": 0.595193,
+            "precision_ci_high": 0.705674,
+            "recall": 0.491979,
+            "lift": 2.458148
+          },
+          {
+            "fraction": 0.3,
+            "customers": 423,
+            "churners_caught": 251,
+            "precision": 0.593381,
+            "precision_ci_low": 0.545934,
+            "precision_ci_high": 0.639147,
+            "recall": 0.671123,
+            "lift": 2.23549
+          }
+        ]
+      },
+      "test_calibration_by_decile": [
+        {
+          "group": "1",
+          "customers": 141,
+          "predicted": 0.008769,
+          "actual": 0.007092
+        },
+        {
+          "group": "2",
+          "customers": 141,
+          "predicted": 0.020024,
+          "actual": 0.007092
+        },
+        {
+          "group": "3",
+          "customers": 141,
+          "predicted": 0.040922,
+          "actual": 0.056738
+        },
+        {
+          "group": "4",
+          "customers": 141,
+          "predicted": 0.079129,
+          "actual": 0.106383
+        },
+        {
+          "group": "5",
+          "customers": 141,
+          "predicted": 0.145561,
+          "actual": 0.156028
+        },
+        {
+          "group": "6",
+          "customers": 140,
+          "predicted": 0.228861,
+          "actual": 0.192857
+        },
+        {
+          "group": "7",
+          "customers": 141,
+          "predicted": 0.318501,
+          "actual": 0.333333
+        },
+        {
+          "group": "8",
+          "customers": 141,
+          "predicted": 0.442914,
+          "actual": 0.48227
+        },
+        {
+          "group": "9",
+          "customers": 141,
+          "predicted": 0.58397,
+          "actual": 0.531915
+        },
+        {
+          "group": "10",
+          "customers": 141,
+          "predicted": 0.762849,
+          "actual": 0.780142
+        }
+      ],
+      "test_calibration_by_tenure": [
+        {
+          "group": "00-01",
+          "customers": 117,
+          "predicted": 0.57004,
+          "actual": 0.615385
+        },
+        {
+          "group": "02-03",
+          "customers": 85,
+          "predicted": 0.572691,
+          "actual": 0.494118
+        },
+        {
+          "group": "04-06",
+          "customers": 88,
+          "predicted": 0.466621,
+          "actual": 0.477273
+        },
+        {
+          "group": "07-12",
+          "customers": 140,
+          "predicted": 0.37757,
+          "actual": 0.35
+        },
+        {
+          "group": "13-24",
+          "customers": 214,
+          "predicted": 0.28204,
+          "actual": 0.280374
+        },
+        {
+          "group": "25-48",
+          "customers": 322,
+          "predicted": 0.180112,
+          "actual": 0.198758
+        },
+        {
+          "group": "49+",
+          "customers": 443,
+          "predicted": 0.097436,
+          "actual": 0.10158
+        }
+      ],
+      "test_calibration_by_contract": [
+        {
+          "group": "Month-to-month",
+          "customers": 780,
+          "predicted": 0.422578,
+          "actual": 0.421795
+        },
+        {
+          "group": "One year",
+          "customers": 295,
+          "predicted": 0.108654,
+          "actual": 0.122034
+        },
+        {
+          "group": "Two year",
+          "customers": 334,
+          "predicted": 0.027392,
+          "actual": 0.026946
+        }
+      ],
+      "importance": [
+        {
+          "feature": "tenure_months",
+          "pr_auc_drop": 0.187965,
+          "std": 0.020875
+        },
+        {
+          "feature": "internet_service",
+          "pr_auc_drop": 0.092706,
+          "std": 0.01273
+        },
+        {
+          "feature": "contract",
+          "pr_auc_drop": 0.058661,
+          "std": 0.014017
+        },
+        {
+          "feature": "has_paperless_billing",
+          "pr_auc_drop": 0.013986,
+          "std": 0.004407
+        },
+        {
+          "feature": "has_phone_service",
+          "pr_auc_drop": 0.008623,
+          "std": 0.005028
+        },
+        {
+          "feature": "has_streaming_movies",
+          "pr_auc_drop": 0.006955,
+          "std": 0.002742
+        },
+        {
+          "feature": "has_online_security",
+          "pr_auc_drop": 0.006377,
+          "std": 0.002765
+        },
+        {
+          "feature": "payment_method",
+          "pr_auc_drop": 0.005632,
+          "std": 0.004593
+        },
+        {
+          "feature": "has_multiple_lines",
+          "pr_auc_drop": 0.005567,
+          "std": 0.004777
+        },
+        {
+          "feature": "has_streaming_tv",
+          "pr_auc_drop": 0.004526,
+          "std": 0.004927
+        },
+        {
+          "feature": "has_tech_support",
+          "pr_auc_drop": 0.00438,
+          "std": 0.003994
+        },
+        {
+          "feature": "is_senior_citizen",
+          "pr_auc_drop": 0.003632,
+          "std": 0.002438
+        },
+        {
+          "feature": "has_dependents",
+          "pr_auc_drop": 0.001333,
+          "std": 0.001806
+        },
+        {
+          "feature": "has_online_backup",
+          "pr_auc_drop": 0.000874,
+          "std": 0.002023
+        },
+        {
+          "feature": "has_device_protection",
+          "pr_auc_drop": -0.000224,
+          "std": 0.000458
+        },
+        {
+          "feature": "has_partner",
+          "pr_auc_drop": -0.000239,
+          "std": 0.000169
+        },
+        {
+          "feature": "monthly_charges",
+          "pr_auc_drop": -0.000454,
+          "std": 0.001429
+        }
+      ]
+    },
+    "targeting": {
+      "label": "PROJECTED under the assumptions in config.yaml",
+      "assumptions": {
+        "offer_cost": 50,
+        "save_rate": 0.2,
+        "months_of_value": 12,
+        "gross_margin": 0.5
+      },
+      "test_customers": 1409,
+      "plans": {
+        "expected_profit_above_zero": {
+          "targeted_customers": 268,
+          "targeted_share": 0.190206,
+          "offer_spend_test_set": 13400,
+          "expected_net_test_set": 4987.82,
+          "backtest_net_test_set": 5522.02,
+          "expected_net_scaled_per_1000": 3539.97,
+          "backtest_net_scaled_per_1000": 3919.11
+        },
+        "same_number_by_risk_only": {
+          "targeted_customers": 268,
+          "targeted_share": 0.190206,
+          "offer_spend_test_set": 13400,
+          "expected_net_test_set": 3845.7,
+          "backtest_net_test_set": 3389.56,
+          "expected_net_scaled_per_1000": 2729.38,
+          "backtest_net_scaled_per_1000": 2405.65
+        },
+        "same_number_at_random": {
+          "targeted_customers": 268,
+          "targeted_share": 0.190206,
+          "offer_spend_test_set": 13400.0,
+          "expected_net_test_set": -7162.23,
+          "backtest_net_test_set": -7054.35,
+          "expected_net_scaled_per_1000": -5083.2,
+          "backtest_net_scaled_per_1000": -5006.63
+        },
+        "everyone": {
+          "targeted_customers": 1409,
+          "targeted_share": 1.0,
+          "offer_spend_test_set": 70450,
+          "expected_net_test_set": -37655.15,
+          "backtest_net_test_set": -37087.96,
+          "expected_net_scaled_per_1000": -26724.74,
+          "backtest_net_scaled_per_1000": -26322.19
+        }
+      },
+      "backtest_95_interval": {
+        "low_scaled_per_1000": 2779.39,
+        "high_scaled_per_1000": 5113.96
+      },
+      "net_per_month_of_value": {
+        "expected_test_set": 415.65,
+        "expected_scaled_per_1000": 295.0
+      },
+      "targeted_group": {
+        "average_predicted_risk": 0.656768,
+        "actual_churn_rate": 0.675373,
+        "average_monthly_charges": 88.06,
+        "lowest_risk_targeted": 0.368752,
+        "share_of_churners_reached": 0.483957
+      },
+      "customers_who_can_never_break_even": 0.286018,
+      "break_even_save_rate": {
+        "expected": 0.145749,
+        "backtest": 0.141634
+      },
+      "break_even_months_of_value": {
+        "expected": 8.74,
+        "backtest": 8.5
+      },
+      "sensitivity": [
+        {
+          "assumption": "save_rate",
+          "value": 0.1,
+          "is_base": false,
+          "targeted_share": 0.007097,
+          "expected_net_scaled_per_1000": 13.22,
+          "backtest_net_scaled_per_1000": 62.95,
+          "original_plan_expected_net_scaled_per_1000": -2985.16,
+          "original_plan_backtest_net_scaled_per_1000": -2795.59
+        },
+        {
+          "assumption": "save_rate",
+          "value": 0.2,
+          "is_base": true,
+          "targeted_share": 0.190206,
+          "expected_net_scaled_per_1000": 3539.97,
+          "backtest_net_scaled_per_1000": 3919.11,
+          "original_plan_expected_net_scaled_per_1000": 3539.97,
+          "original_plan_backtest_net_scaled_per_1000": 3919.11
+        },
+        {
+          "assumption": "save_rate",
+          "value": 0.3,
+          "is_base": false,
+          "targeted_share": 0.276082,
+          "expected_net_scaled_per_1000": 11060.0,
+          "backtest_net_scaled_per_1000": 11318.21,
+          "original_plan_expected_net_scaled_per_1000": 10065.1,
+          "original_plan_backtest_net_scaled_per_1000": 10633.8
+        },
+        {
+          "assumption": "offer_cost",
+          "value": 25,
+          "is_base": false,
+          "targeted_share": 0.349894,
+          "expected_net_scaled_per_1000": 9965.11,
+          "backtest_net_scaled_per_1000": 9577.74,
+          "original_plan_expected_net_scaled_per_1000": 8295.12,
+          "original_plan_backtest_net_scaled_per_1000": 8674.25
+        },
+        {
+          "assumption": "offer_cost",
+          "value": 50,
+          "is_base": true,
+          "targeted_share": 0.190206,
+          "expected_net_scaled_per_1000": 3539.97,
+          "backtest_net_scaled_per_1000": 3919.11,
+          "original_plan_expected_net_scaled_per_1000": 3539.97,
+          "original_plan_backtest_net_scaled_per_1000": 3919.11
+        },
+        {
+          "assumption": "offer_cost",
+          "value": 100,
+          "is_base": false,
+          "targeted_share": 0.007097,
+          "expected_net_scaled_per_1000": 26.43,
+          "backtest_net_scaled_per_1000": 125.89,
+          "original_plan_expected_net_scaled_per_1000": -5970.32,
+          "original_plan_backtest_net_scaled_per_1000": -5591.19
+        },
+        {
+          "assumption": "gross_margin",
+          "value": 0.4,
+          "is_base": false,
+          "targeted_share": 0.117814,
+          "expected_net_scaled_per_1000": 1298.31,
+          "backtest_net_scaled_per_1000": 1420.29,
+          "original_plan_expected_net_scaled_per_1000": 929.92,
+          "original_plan_backtest_net_scaled_per_1000": 1233.23
+        },
+        {
+          "assumption": "gross_margin",
+          "value": 0.5,
+          "is_base": true,
+          "targeted_share": 0.190206,
+          "expected_net_scaled_per_1000": 3539.97,
+          "backtest_net_scaled_per_1000": 3919.11,
+          "original_plan_expected_net_scaled_per_1000": 3539.97,
+          "original_plan_backtest_net_scaled_per_1000": 3919.11
+        },
+        {
+          "assumption": "gross_margin",
+          "value": 0.6,
+          "is_base": false,
+          "targeted_share": 0.22995,
+          "expected_net_scaled_per_1000": 6319.81,
+          "backtest_net_scaled_per_1000": 6462.98,
+          "original_plan_expected_net_scaled_per_1000": 6150.02,
+          "original_plan_backtest_net_scaled_per_1000": 6604.99
+        },
+        {
+          "assumption": "months_of_value",
+          "value": 3,
+          "is_base": false,
+          "targeted_share": 0.0,
+          "expected_net_scaled_per_1000": 0.0,
+          "backtest_net_scaled_per_1000": 0.0,
+          "original_plan_expected_net_scaled_per_1000": -6247.73,
+          "original_plan_backtest_net_scaled_per_1000": -6152.94
+        },
+        {
+          "assumption": "months_of_value",
+          "value": 6,
+          "is_base": false,
+          "targeted_share": 0.007097,
+          "expected_net_scaled_per_1000": 13.22,
+          "backtest_net_scaled_per_1000": 62.95,
+          "original_plan_expected_net_scaled_per_1000": -2985.16,
+          "original_plan_backtest_net_scaled_per_1000": -2795.59
+        },
+        {
+          "assumption": "months_of_value",
+          "value": 12,
+          "is_base": true,
+          "targeted_share": 0.190206,
+          "expected_net_scaled_per_1000": 3539.97,
+          "backtest_net_scaled_per_1000": 3919.11,
+          "original_plan_expected_net_scaled_per_1000": 3539.97,
+          "original_plan_backtest_net_scaled_per_1000": 3919.11
+        }
+      ]
+    },
+    "experiment": {
+      "baseline_churn_rate": 0.675373,
+      "break_even_drop": 0.095656,
+      "assumed_drop": 0.135075,
+      "average_customer_value_projected": 528.38,
+      "segment": {
+        "available_now_scaled": 1340,
+        "new_per_month_scaled": 205
+      },
+      "sample_sizes": [
+        {
+          "mde": 0.03,
+          "is_main": false,
+          "save_rate_equivalent": 0.04442,
+          "per_arm": 3911,
+          "total": 7822,
+          "enrollment_waves": 33,
+          "days_to_result": 990
+        },
+        {
+          "mde": 0.05,
+          "is_main": false,
+          "save_rate_equivalent": 0.074033,
+          "per_arm": 1427,
+          "total": 2854,
+          "enrollment_waves": 9,
+          "days_to_result": 270
+        },
+        {
+          "mde": 0.08,
+          "is_main": false,
+          "save_rate_equivalent": 0.118453,
+          "per_arm": 567,
+          "total": 1134,
+          "enrollment_waves": 1,
+          "days_to_result": 30
+        },
+        {
+          "mde": 0.1,
+          "is_main": true,
+          "save_rate_equivalent": 0.148066,
+          "per_arm": 367,
+          "total": 734,
+          "enrollment_waves": 1,
+          "days_to_result": 30
+        }
+      ],
+      "detectable_drop_if_whole_segment_enrolled": 0.073442,
+      "offer_budget_main_test": 18350,
+      "simulated_test": {
+        "label": "SIMULATED. No real experiment has been run.",
+        "assumed_save_rate": 0.2,
+        "control_customers": 367,
+        "offer_customers": 367,
+        "control_churn_rate": 0.659401,
+        "offer_churn_rate": 0.542234,
+        "drop": 0.117166,
+        "drop_ci_low": 0.046324,
+        "drop_ci_high": 0.186365,
+        "p_value": 0.00119,
+        "offer_cost_per_saved_customer": 426.74,
+        "decision": "ship, if the guardrails hold"
+      },
+      "simulated_ship_chances": [
+        {
+          "true_drop": 0.0,
+          "chance_significant": 0.0247,
+          "chance_ship": 0.0027
+        },
+        {
+          "true_drop": 0.05,
+          "chance_significant": 0.2951,
+          "chance_ship": 0.0936
+        },
+        {
+          "true_drop": 0.095656,
+          "chance_significant": 0.7694,
+          "chance_ship": 0.4898
+        },
+        {
+          "true_drop": 0.1,
+          "chance_significant": 0.8037,
+          "chance_ship": 0.536
+        },
+        {
+          "true_drop": 0.135075,
+          "chance_significant": 0.9639,
+          "chance_ship": 0.8558
+        }
+      ]
+    }
+  },
+  "offer": {
+    "offer_cost": 50,
+    "save_rate": 0.2,
+    "months_of_value": 12,
+    "gross_margin": 0.5
+  },
+  "experiment": {
+    "alpha": 0.05,
+    "power": 0.8,
+    "mde_options": [
+      0.03,
+      0.05,
+      0.08,
+      0.1
+    ],
+    "main_mde": 0.1,
+    "outcome_window_days": 30,
+    "simulation_seed": 42
+  }
+}
