@@ -1,0 +1,10 @@
+{
+  "data": {
+    "customers": 7043,
+    "churned_customers": 1869,
+    "churn_rate": 0.2654,
+    "blank_total_charges": 11,
+    "zero_tenure_customers": 11,
+    "zero_tenure_churned": 0
+  }
+}
