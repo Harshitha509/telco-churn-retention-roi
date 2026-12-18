@@ -8,7 +8,7 @@ import pandas as pd
 from matplotlib.ticker import MultipleLocator, PercentFormatter
 
 from src.charts import (
-    BASELINE, BLUE, GRID, INK, MUTED, ORANGE, new_chart, save_chart,
+    BLUE, INK, MUTED, ORANGE, new_chart, new_plot, save_chart,
 )
 
 FEATURE_NAMES = {
@@ -21,22 +21,6 @@ FEATURE_NAMES = {
     "has_tech_support": "Tech support", "has_streaming_tv": "Streaming TV",
     "has_streaming_movies": "Streaming movies", "has_paperless_billing": "Paperless billing",
 }
-
-
-def new_plot(title: str, x_label: str, y_label: str, height: float = 5.5):
-    """Empty line or dot chart with percentage axes and the shared style."""
-    plt.rcParams["font.family"] = ["Segoe UI", "Arial", "DejaVu Sans"]
-    fig, ax = plt.subplots(figsize=(9, height), layout="constrained")
-    fig.suptitle(title, x=0.01, ha="left", fontsize=14, fontweight="bold", color=INK)
-    ax.set_xlabel(x_label, color=MUTED)
-    ax.set_ylabel(y_label, color=MUTED)
-    ax.yaxis.set_major_formatter(PercentFormatter(1, decimals=0))
-    ax.grid(color=GRID, linewidth=0.8)
-    ax.set_axisbelow(True)
-    ax.spines[["top", "right"]].set_visible(False)
-    ax.spines[["left", "bottom"]].set_color(BASELINE)
-    ax.tick_params(length=0, colors=MUTED)
-    return fig, ax
 
 
 def gains_chart(scored: pd.DataFrame, model: dict, path: Path) -> None:

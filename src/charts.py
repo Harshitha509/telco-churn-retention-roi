@@ -31,6 +31,22 @@ def new_chart(title: str, subtitle: str, row_count: int):
     return fig, ax
 
 
+def new_plot(title: str, x_label: str, y_label: str, height: float = 5.5):
+    """Empty line or dot chart with percentage axes and the shared style."""
+    plt.rcParams["font.family"] = ["Segoe UI", "Arial", "DejaVu Sans"]
+    fig, ax = plt.subplots(figsize=(9, height), layout="constrained")
+    fig.suptitle(title, x=0.01, ha="left", fontsize=14, fontweight="bold", color=INK)
+    ax.set_xlabel(x_label, color=MUTED)
+    ax.set_ylabel(y_label, color=MUTED)
+    ax.yaxis.set_major_formatter(PercentFormatter(1, decimals=0))
+    ax.grid(color=GRID, linewidth=0.8)
+    ax.set_axisbelow(True)
+    ax.spines[["top", "right"]].set_visible(False)
+    ax.spines[["left", "bottom"]].set_color(BASELINE)
+    ax.tick_params(length=0, colors=MUTED)
+    return fig, ax
+
+
 def add_value_labels(ax, bars) -> None:
     """Print the churn rate at the end of each bar."""
     labels = [pct(bar.get_width()) for bar in bars]

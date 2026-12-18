@@ -984,5 +984,199 @@
         "std": 0.001429
       }
     ]
+  },
+  "targeting": {
+    "label": "PROJECTED under the assumptions in config.yaml",
+    "assumptions": {
+      "offer_cost": 50,
+      "save_rate": 0.2,
+      "months_of_value": 12,
+      "gross_margin": 0.5
+    },
+    "test_customers": 1409,
+    "plans": {
+      "expected_profit_above_zero": {
+        "targeted_customers": 268,
+        "targeted_share": 0.190206,
+        "offer_spend_test_set": 13400,
+        "expected_net_test_set": 4987.82,
+        "backtest_net_test_set": 5522.02,
+        "expected_net_scaled_per_1000": 3539.97,
+        "backtest_net_scaled_per_1000": 3919.11
+      },
+      "same_number_by_risk_only": {
+        "targeted_customers": 268,
+        "targeted_share": 0.190206,
+        "offer_spend_test_set": 13400,
+        "expected_net_test_set": 3845.7,
+        "backtest_net_test_set": 3389.56,
+        "expected_net_scaled_per_1000": 2729.38,
+        "backtest_net_scaled_per_1000": 2405.65
+      },
+      "same_number_at_random": {
+        "targeted_customers": 268,
+        "targeted_share": 0.190206,
+        "offer_spend_test_set": 13400.0,
+        "expected_net_test_set": -7162.23,
+        "backtest_net_test_set": -7054.35,
+        "expected_net_scaled_per_1000": -5083.2,
+        "backtest_net_scaled_per_1000": -5006.63
+      },
+      "everyone": {
+        "targeted_customers": 1409,
+        "targeted_share": 1.0,
+        "offer_spend_test_set": 70450,
+        "expected_net_test_set": -37655.15,
+        "backtest_net_test_set": -37087.96,
+        "expected_net_scaled_per_1000": -26724.74,
+        "backtest_net_scaled_per_1000": -26322.19
+      }
+    },
+    "backtest_95_interval": {
+      "low_scaled_per_1000": 2779.39,
+      "high_scaled_per_1000": 5113.96
+    },
+    "net_per_month_of_value": {
+      "expected_test_set": 415.65,
+      "expected_scaled_per_1000": 295.0
+    },
+    "targeted_group": {
+      "average_predicted_risk": 0.656768,
+      "actual_churn_rate": 0.675373,
+      "average_monthly_charges": 88.06,
+      "lowest_risk_targeted": 0.368752,
+      "share_of_churners_reached": 0.483957
+    },
+    "customers_who_can_never_break_even": 0.286018,
+    "break_even_save_rate": {
+      "expected": 0.145749,
+      "backtest": 0.141634
+    },
+    "break_even_months_of_value": {
+      "expected": 8.74,
+      "backtest": 8.5
+    },
+    "sensitivity": [
+      {
+        "assumption": "save_rate",
+        "value": 0.1,
+        "is_base": false,
+        "targeted_share": 0.007097,
+        "expected_net_scaled_per_1000": 13.22,
+        "backtest_net_scaled_per_1000": 62.95,
+        "original_plan_expected_net_scaled_per_1000": -2985.16,
+        "original_plan_backtest_net_scaled_per_1000": -2795.59
+      },
+      {
+        "assumption": "save_rate",
+        "value": 0.2,
+        "is_base": true,
+        "targeted_share": 0.190206,
+        "expected_net_scaled_per_1000": 3539.97,
+        "backtest_net_scaled_per_1000": 3919.11,
+        "original_plan_expected_net_scaled_per_1000": 3539.97,
+        "original_plan_backtest_net_scaled_per_1000": 3919.11
+      },
+      {
+        "assumption": "save_rate",
+        "value": 0.3,
+        "is_base": false,
+        "targeted_share": 0.276082,
+        "expected_net_scaled_per_1000": 11060.0,
+        "backtest_net_scaled_per_1000": 11318.21,
+        "original_plan_expected_net_scaled_per_1000": 10065.1,
+        "original_plan_backtest_net_scaled_per_1000": 10633.8
+      },
+      {
+        "assumption": "offer_cost",
+        "value": 25,
+        "is_base": false,
+        "targeted_share": 0.349894,
+        "expected_net_scaled_per_1000": 9965.11,
+        "backtest_net_scaled_per_1000": 9577.74,
+        "original_plan_expected_net_scaled_per_1000": 8295.12,
+        "original_plan_backtest_net_scaled_per_1000": 8674.25
+      },
+      {
+        "assumption": "offer_cost",
+        "value": 50,
+        "is_base": true,
+        "targeted_share": 0.190206,
+        "expected_net_scaled_per_1000": 3539.97,
+        "backtest_net_scaled_per_1000": 3919.11,
+        "original_plan_expected_net_scaled_per_1000": 3539.97,
+        "original_plan_backtest_net_scaled_per_1000": 3919.11
+      },
+      {
+        "assumption": "offer_cost",
+        "value": 100,
+        "is_base": false,
+        "targeted_share": 0.007097,
+        "expected_net_scaled_per_1000": 26.43,
+        "backtest_net_scaled_per_1000": 125.89,
+        "original_plan_expected_net_scaled_per_1000": -5970.32,
+        "original_plan_backtest_net_scaled_per_1000": -5591.19
+      },
+      {
+        "assumption": "gross_margin",
+        "value": 0.4,
+        "is_base": false,
+        "targeted_share": 0.117814,
+        "expected_net_scaled_per_1000": 1298.31,
+        "backtest_net_scaled_per_1000": 1420.29,
+        "original_plan_expected_net_scaled_per_1000": 929.92,
+        "original_plan_backtest_net_scaled_per_1000": 1233.23
+      },
+      {
+        "assumption": "gross_margin",
+        "value": 0.5,
+        "is_base": true,
+        "targeted_share": 0.190206,
+        "expected_net_scaled_per_1000": 3539.97,
+        "backtest_net_scaled_per_1000": 3919.11,
+        "original_plan_expected_net_scaled_per_1000": 3539.97,
+        "original_plan_backtest_net_scaled_per_1000": 3919.11
+      },
+      {
+        "assumption": "gross_margin",
+        "value": 0.6,
+        "is_base": false,
+        "targeted_share": 0.22995,
+        "expected_net_scaled_per_1000": 6319.81,
+        "backtest_net_scaled_per_1000": 6462.98,
+        "original_plan_expected_net_scaled_per_1000": 6150.02,
+        "original_plan_backtest_net_scaled_per_1000": 6604.99
+      },
+      {
+        "assumption": "months_of_value",
+        "value": 3,
+        "is_base": false,
+        "targeted_share": 0.0,
+        "expected_net_scaled_per_1000": 0.0,
+        "backtest_net_scaled_per_1000": 0.0,
+        "original_plan_expected_net_scaled_per_1000": -6247.73,
+        "original_plan_backtest_net_scaled_per_1000": -6152.94
+      },
+      {
+        "assumption": "months_of_value",
+        "value": 6,
+        "is_base": false,
+        "targeted_share": 0.007097,
+        "expected_net_scaled_per_1000": 13.22,
+        "backtest_net_scaled_per_1000": 62.95,
+        "original_plan_expected_net_scaled_per_1000": -2985.16,
+        "original_plan_backtest_net_scaled_per_1000": -2795.59
+      },
+      {
+        "assumption": "months_of_value",
+        "value": 12,
+        "is_base": true,
+        "targeted_share": 0.190206,
+        "expected_net_scaled_per_1000": 3539.97,
+        "backtest_net_scaled_per_1000": 3919.11,
+        "original_plan_expected_net_scaled_per_1000": 3539.97,
+        "original_plan_backtest_net_scaled_per_1000": 3919.11
+      }
+    ]
   }
 }
