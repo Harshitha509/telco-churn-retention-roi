@@ -1,6 +1,6 @@
 """Run the whole project from raw CSV to results with one command.
 
-Built so far: ingest -> dbt -> data summary -> churn drivers. Later steps are added as they are built.
+Built so far: ingest -> dbt -> data summary -> churn drivers -> model. Later steps are added as they are built.
 """
 
 import json
@@ -13,6 +13,8 @@ from pathlib import Path
 from src.data_summary import summarize_data
 from src.drivers import load_features, save_driver_charts, summarize_drivers
 from src.ingest import load_raw_csv
+from src.model_charts import save_model_charts
+from src.train import save_model, train_churn_model
 from src.utils import ROOT, load_config, save_results
 
 
@@ -52,6 +54,12 @@ def main() -> None:
     save_results("drivers", drivers, paths["results"])
     save_driver_charts(drivers, paths["figures"])
     print(f"Churn driver charts saved to {paths['figures']}")
+
+    model, scored, model_results = train_churn_model(customers, config["model"])
+    save_model(model, scored, paths["app_data"])
+    save_results("model", model_results, paths["results"])
+    save_model_charts(scored, model_results, paths["figures"])
+    print(f"Model: {model_results['chosen_model']}, recalibration: {model_results['chosen_calibration']}")
 
 
 if __name__ == "__main__":

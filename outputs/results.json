@@ -292,5 +292,697 @@
         "churn_rate_without": 0.335231
       }
     ]
+  },
+  "model": {
+    "train_customers": 5634,
+    "test_customers": 1409,
+    "test_churn_rate": 0.265436,
+    "chosen_model": "logistic_regression",
+    "chosen_calibration": "none",
+    "boosting_settings": {
+      "l2_regularization": 5,
+      "learning_rate": 0.1,
+      "max_iter": 100,
+      "max_leaf_nodes": 4
+    },
+    "cross_validation": {
+      "logistic_linear_tenure": {
+        "roc_auc": 0.842776,
+        "pr_auc": 0.645016,
+        "log_loss": 0.419667,
+        "brier": 0.136166,
+        "calibration_gap": 0.010554,
+        "calibration_intercept": -0.012107,
+        "calibration_slope": 0.980179,
+        "top": [
+          {
+            "fraction": 0.1,
+            "customers": 563,
+            "churners_caught": 417,
+            "precision": 0.740675,
+            "precision_ci_low": 0.702928,
+            "precision_ci_high": 0.77516,
+            "recall": 0.27893,
+            "lift": 2.791279
+          },
+          {
+            "fraction": 0.2,
+            "customers": 1127,
+            "churners_caught": 759,
+            "precision": 0.673469,
+            "precision_ci_low": 0.645542,
+            "precision_ci_high": 0.700218,
+            "recall": 0.507692,
+            "lift": 2.538011
+          },
+          {
+            "fraction": 0.3,
+            "customers": 1690,
+            "churners_caught": 994,
+            "precision": 0.588166,
+            "precision_ci_low": 0.564527,
+            "precision_ci_high": 0.611405,
+            "recall": 0.664883,
+            "lift": 2.216539
+          }
+        ]
+      },
+      "logistic_regression": {
+        "roc_auc": 0.849662,
+        "pr_auc": 0.665431,
+        "log_loss": 0.411396,
+        "brier": 0.133068,
+        "calibration_gap": 0.013596,
+        "calibration_intercept": -0.011246,
+        "calibration_slope": 0.980747,
+        "top": [
+          {
+            "fraction": 0.1,
+            "customers": 563,
+            "churners_caught": 432,
+            "precision": 0.767318,
+            "precision_ci_low": 0.730675,
+            "precision_ci_high": 0.800338,
+            "recall": 0.288963,
+            "lift": 2.891685
+          },
+          {
+            "fraction": 0.2,
+            "customers": 1127,
+            "churners_caught": 782,
+            "precision": 0.693878,
+            "precision_ci_low": 0.666349,
+            "precision_ci_high": 0.720089,
+            "recall": 0.523077,
+            "lift": 2.61492
+          },
+          {
+            "fraction": 0.3,
+            "customers": 1690,
+            "churners_caught": 1013,
+            "precision": 0.599408,
+            "precision_ci_low": 0.575846,
+            "precision_ci_high": 0.62252,
+            "recall": 0.677592,
+            "lift": 2.258907
+          }
+        ]
+      },
+      "gradient_boosting": {
+        "roc_auc": 0.848738,
+        "pr_auc": 0.661196,
+        "log_loss": 0.412501,
+        "brier": 0.133731,
+        "calibration_gap": 0.010172,
+        "calibration_intercept": 0.016365,
+        "calibration_slope": 1.027148,
+        "top": [
+          {
+            "fraction": 0.1,
+            "customers": 563,
+            "churners_caught": 419,
+            "precision": 0.744227,
+            "precision_ci_low": 0.706617,
+            "precision_ci_high": 0.778527,
+            "recall": 0.280268,
+            "lift": 2.804667
+          },
+          {
+            "fraction": 0.2,
+            "customers": 1127,
+            "churners_caught": 757,
+            "precision": 0.671695,
+            "precision_ci_low": 0.643735,
+            "precision_ci_high": 0.698488,
+            "recall": 0.506355,
+            "lift": 2.531323
+          },
+          {
+            "fraction": 0.3,
+            "customers": 1690,
+            "churners_caught": 1018,
+            "precision": 0.602367,
+            "precision_ci_low": 0.578827,
+            "precision_ci_high": 0.625443,
+            "recall": 0.680936,
+            "lift": 2.270057
+          }
+        ]
+      }
+    },
+    "cross_validation_calibration": {
+      "none": {
+        "roc_auc": 0.849662,
+        "pr_auc": 0.665431,
+        "log_loss": 0.411396,
+        "brier": 0.133068,
+        "calibration_gap": 0.013596,
+        "calibration_intercept": -0.011246,
+        "calibration_slope": 0.980747,
+        "top": [
+          {
+            "fraction": 0.1,
+            "customers": 563,
+            "churners_caught": 432,
+            "precision": 0.767318,
+            "precision_ci_low": 0.730675,
+            "precision_ci_high": 0.800338,
+            "recall": 0.288963,
+            "lift": 2.891685
+          },
+          {
+            "fraction": 0.2,
+            "customers": 1127,
+            "churners_caught": 782,
+            "precision": 0.693878,
+            "precision_ci_low": 0.666349,
+            "precision_ci_high": 0.720089,
+            "recall": 0.523077,
+            "lift": 2.61492
+          },
+          {
+            "fraction": 0.3,
+            "customers": 1690,
+            "churners_caught": 1013,
+            "precision": 0.599408,
+            "precision_ci_low": 0.575846,
+            "precision_ci_high": 0.62252,
+            "recall": 0.677592,
+            "lift": 2.258907
+          }
+        ]
+      },
+      "sigmoid": {
+        "roc_auc": 0.84971,
+        "pr_auc": 0.665451,
+        "log_loss": 0.411316,
+        "brier": 0.133079,
+        "calibration_gap": 0.014802,
+        "calibration_intercept": 0.006803,
+        "calibration_slope": 1.012043,
+        "top": [
+          {
+            "fraction": 0.1,
+            "customers": 563,
+            "churners_caught": 432,
+            "precision": 0.767318,
+            "precision_ci_low": 0.730675,
+            "precision_ci_high": 0.800338,
+            "recall": 0.288963,
+            "lift": 2.891685
+          },
+          {
+            "fraction": 0.2,
+            "customers": 1127,
+            "churners_caught": 784,
+            "precision": 0.695652,
+            "precision_ci_low": 0.668161,
+            "precision_ci_high": 0.721814,
+            "recall": 0.524415,
+            "lift": 2.621608
+          },
+          {
+            "fraction": 0.3,
+            "customers": 1690,
+            "churners_caught": 1013,
+            "precision": 0.599408,
+            "precision_ci_low": 0.575846,
+            "precision_ci_high": 0.62252,
+            "recall": 0.677592,
+            "lift": 2.258907
+          }
+        ]
+      },
+      "isotonic": {
+        "roc_auc": 0.849073,
+        "pr_auc": 0.66459,
+        "log_loss": 0.423245,
+        "brier": 0.132791,
+        "calibration_gap": 0.015095,
+        "calibration_intercept": -0.046309,
+        "calibration_slope": 0.934443,
+        "top": [
+          {
+            "fraction": 0.1,
+            "customers": 563,
+            "churners_caught": 430,
+            "precision": 0.763766,
+            "precision_ci_low": 0.726965,
+            "precision_ci_high": 0.796992,
+            "recall": 0.287625,
+            "lift": 2.878298
+          },
+          {
+            "fraction": 0.2,
+            "customers": 1127,
+            "churners_caught": 778,
+            "precision": 0.690328,
+            "precision_ci_low": 0.662726,
+            "precision_ci_high": 0.716637,
+            "recall": 0.520401,
+            "lift": 2.601545
+          },
+          {
+            "fraction": 0.3,
+            "customers": 1690,
+            "churners_caught": 1007,
+            "precision": 0.595858,
+            "precision_ci_low": 0.57227,
+            "precision_ci_high": 0.619011,
+            "recall": 0.673579,
+            "lift": 2.245528
+          }
+        ]
+      }
+    },
+    "cv_calibration_by_tenure": {
+      "logistic_linear_tenure": [
+        {
+          "group": "00-01",
+          "customers": 507,
+          "predicted": 0.461917,
+          "actual": 0.607495
+        },
+        {
+          "group": "02-03",
+          "customers": 353,
+          "predicted": 0.483416,
+          "actual": 0.495751
+        },
+        {
+          "group": "04-06",
+          "customers": 331,
+          "predicted": 0.454905,
+          "actual": 0.438066
+        },
+        {
+          "group": "07-12",
+          "customers": 565,
+          "predicted": 0.410751,
+          "actual": 0.361062
+        },
+        {
+          "group": "13-24",
+          "customers": 810,
+          "predicted": 0.345133,
+          "actual": 0.288889
+        },
+        {
+          "group": "25-48",
+          "customers": 1272,
+          "predicted": 0.227139,
+          "actual": 0.205189
+        },
+        {
+          "group": "49+",
+          "customers": 1796,
+          "predicted": 0.077542,
+          "actual": 0.093541
+        }
+      ],
+      "logistic_regression": [
+        {
+          "group": "00-01",
+          "customers": 507,
+          "predicted": 0.574196,
+          "actual": 0.607495
+        },
+        {
+          "group": "02-03",
+          "customers": 353,
+          "predicted": 0.536868,
+          "actual": 0.495751
+        },
+        {
+          "group": "04-06",
+          "customers": 331,
+          "predicted": 0.453351,
+          "actual": 0.438066
+        },
+        {
+          "group": "07-12",
+          "customers": 565,
+          "predicted": 0.366951,
+          "actual": 0.361062
+        },
+        {
+          "group": "13-24",
+          "customers": 810,
+          "predicted": 0.285719,
+          "actual": 0.288889
+        },
+        {
+          "group": "25-48",
+          "customers": 1272,
+          "predicted": 0.200292,
+          "actual": 0.205189
+        },
+        {
+          "group": "49+",
+          "customers": 1796,
+          "predicted": 0.094917,
+          "actual": 0.093541
+        }
+      ],
+      "gradient_boosting": [
+        {
+          "group": "00-01",
+          "customers": 507,
+          "predicted": 0.586975,
+          "actual": 0.607495
+        },
+        {
+          "group": "02-03",
+          "customers": 353,
+          "predicted": 0.494321,
+          "actual": 0.495751
+        },
+        {
+          "group": "04-06",
+          "customers": 331,
+          "predicted": 0.435211,
+          "actual": 0.438066
+        },
+        {
+          "group": "07-12",
+          "customers": 565,
+          "predicted": 0.360114,
+          "actual": 0.361062
+        },
+        {
+          "group": "13-24",
+          "customers": 810,
+          "predicted": 0.291362,
+          "actual": 0.288889
+        },
+        {
+          "group": "25-48",
+          "customers": 1272,
+          "predicted": 0.206804,
+          "actual": 0.205189
+        },
+        {
+          "group": "49+",
+          "customers": 1796,
+          "predicted": 0.098302,
+          "actual": 0.093541
+        }
+      ]
+    },
+    "test": {
+      "roc_auc": 0.848896,
+      "pr_auc": 0.674573,
+      "log_loss": 0.410276,
+      "brier": 0.134235,
+      "calibration_gap": 0.022759,
+      "calibration_intercept": 0.007745,
+      "calibration_slope": 0.984554,
+      "top": [
+        {
+          "fraction": 0.1,
+          "customers": 141,
+          "churners_caught": 110,
+          "precision": 0.780142,
+          "precision_ci_low": 0.704857,
+          "precision_ci_high": 0.840567,
+          "recall": 0.294118,
+          "lift": 2.939091
+        },
+        {
+          "fraction": 0.2,
+          "customers": 282,
+          "churners_caught": 185,
+          "precision": 0.656028,
+          "precision_ci_low": 0.598822,
+          "precision_ci_high": 0.709041,
+          "recall": 0.494652,
+          "lift": 2.471508
+        },
+        {
+          "fraction": 0.3,
+          "customers": 423,
+          "churners_caught": 253,
+          "precision": 0.598109,
+          "precision_ci_low": 0.550706,
+          "precision_ci_high": 0.643746,
+          "recall": 0.676471,
+          "lift": 2.253303
+        }
+      ]
+    },
+    "test_gradient_boosting": {
+      "roc_auc": 0.848695,
+      "pr_auc": 0.67195,
+      "log_loss": 0.411427,
+      "brier": 0.134252,
+      "calibration_gap": 0.019013,
+      "calibration_intercept": 0.031592,
+      "calibration_slope": 1.02854,
+      "top": [
+        {
+          "fraction": 0.1,
+          "customers": 141,
+          "churners_caught": 110,
+          "precision": 0.780142,
+          "precision_ci_low": 0.704857,
+          "precision_ci_high": 0.840567,
+          "recall": 0.294118,
+          "lift": 2.939091
+        },
+        {
+          "fraction": 0.2,
+          "customers": 282,
+          "churners_caught": 184,
+          "precision": 0.652482,
+          "precision_ci_low": 0.595193,
+          "precision_ci_high": 0.705674,
+          "recall": 0.491979,
+          "lift": 2.458148
+        },
+        {
+          "fraction": 0.3,
+          "customers": 423,
+          "churners_caught": 251,
+          "precision": 0.593381,
+          "precision_ci_low": 0.545934,
+          "precision_ci_high": 0.639147,
+          "recall": 0.671123,
+          "lift": 2.23549
+        }
+      ]
+    },
+    "test_calibration_by_decile": [
+      {
+        "group": "1",
+        "customers": 141,
+        "predicted": 0.008769,
+        "actual": 0.007092
+      },
+      {
+        "group": "2",
+        "customers": 141,
+        "predicted": 0.020024,
+        "actual": 0.007092
+      },
+      {
+        "group": "3",
+        "customers": 141,
+        "predicted": 0.040922,
+        "actual": 0.056738
+      },
+      {
+        "group": "4",
+        "customers": 141,
+        "predicted": 0.079129,
+        "actual": 0.106383
+      },
+      {
+        "group": "5",
+        "customers": 141,
+        "predicted": 0.145561,
+        "actual": 0.156028
+      },
+      {
+        "group": "6",
+        "customers": 140,
+        "predicted": 0.228861,
+        "actual": 0.192857
+      },
+      {
+        "group": "7",
+        "customers": 141,
+        "predicted": 0.318501,
+        "actual": 0.333333
+      },
+      {
+        "group": "8",
+        "customers": 141,
+        "predicted": 0.442914,
+        "actual": 0.48227
+      },
+      {
+        "group": "9",
+        "customers": 141,
+        "predicted": 0.58397,
+        "actual": 0.531915
+      },
+      {
+        "group": "10",
+        "customers": 141,
+        "predicted": 0.762849,
+        "actual": 0.780142
+      }
+    ],
+    "test_calibration_by_tenure": [
+      {
+        "group": "00-01",
+        "customers": 117,
+        "predicted": 0.57004,
+        "actual": 0.615385
+      },
+      {
+        "group": "02-03",
+        "customers": 85,
+        "predicted": 0.572691,
+        "actual": 0.494118
+      },
+      {
+        "group": "04-06",
+        "customers": 88,
+        "predicted": 0.466621,
+        "actual": 0.477273
+      },
+      {
+        "group": "07-12",
+        "customers": 140,
+        "predicted": 0.37757,
+        "actual": 0.35
+      },
+      {
+        "group": "13-24",
+        "customers": 214,
+        "predicted": 0.28204,
+        "actual": 0.280374
+      },
+      {
+        "group": "25-48",
+        "customers": 322,
+        "predicted": 0.180112,
+        "actual": 0.198758
+      },
+      {
+        "group": "49+",
+        "customers": 443,
+        "predicted": 0.097436,
+        "actual": 0.10158
+      }
+    ],
+    "test_calibration_by_contract": [
+      {
+        "group": "Month-to-month",
+        "customers": 780,
+        "predicted": 0.422578,
+        "actual": 0.421795
+      },
+      {
+        "group": "One year",
+        "customers": 295,
+        "predicted": 0.108654,
+        "actual": 0.122034
+      },
+      {
+        "group": "Two year",
+        "customers": 334,
+        "predicted": 0.027392,
+        "actual": 0.026946
+      }
+    ],
+    "importance": [
+      {
+        "feature": "tenure_months",
+        "pr_auc_drop": 0.187965,
+        "std": 0.020875
+      },
+      {
+        "feature": "internet_service",
+        "pr_auc_drop": 0.092706,
+        "std": 0.01273
+      },
+      {
+        "feature": "contract",
+        "pr_auc_drop": 0.058661,
+        "std": 0.014017
+      },
+      {
+        "feature": "has_paperless_billing",
+        "pr_auc_drop": 0.013986,
+        "std": 0.004407
+      },
+      {
+        "feature": "has_phone_service",
+        "pr_auc_drop": 0.008623,
+        "std": 0.005028
+      },
+      {
+        "feature": "has_streaming_movies",
+        "pr_auc_drop": 0.006955,
+        "std": 0.002742
+      },
+      {
+        "feature": "has_online_security",
+        "pr_auc_drop": 0.006377,
+        "std": 0.002765
+      },
+      {
+        "feature": "payment_method",
+        "pr_auc_drop": 0.005632,
+        "std": 0.004593
+      },
+      {
+        "feature": "has_multiple_lines",
+        "pr_auc_drop": 0.005567,
+        "std": 0.004777
+      },
+      {
+        "feature": "has_streaming_tv",
+        "pr_auc_drop": 0.004526,
+        "std": 0.004927
+      },
+      {
+        "feature": "has_tech_support",
+        "pr_auc_drop": 0.00438,
+        "std": 0.003994
+      },
+      {
+        "feature": "is_senior_citizen",
+        "pr_auc_drop": 0.003632,
+        "std": 0.002438
+      },
+      {
+        "feature": "has_dependents",
+        "pr_auc_drop": 0.001333,
+        "std": 0.001806
+      },
+      {
+        "feature": "has_online_backup",
+        "pr_auc_drop": 0.000874,
+        "std": 0.002023
+      },
+      {
+        "feature": "has_device_protection",
+        "pr_auc_drop": -0.000224,
+        "std": 0.000458
+      },
+      {
+        "feature": "has_partner",
+        "pr_auc_drop": -0.000239,
+        "std": 0.000169
+      },
+      {
+        "feature": "monthly_charges",
+        "pr_auc_drop": -0.000454,
+        "std": 0.001429
+      }
+    ]
   }
 }
