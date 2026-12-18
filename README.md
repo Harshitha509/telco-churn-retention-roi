@@ -75,6 +75,45 @@ ROC-AUC is 0.849 and PR-AUC is 0.675.
 
 ## Targeting ROI
 
+> Every dollar figure in this section is **projected**. It depends on assumptions in [config.yaml](config.yaml) that the dataset cannot confirm: a $50 offer, a 20% save rate, 12 months of value per saved customer and a 50% gross margin.
+
+A customer gets the offer only if the expected profit is above zero:
+
+`churn risk x save rate x (monthly charges x months of value x gross margin) - offer cost`
+
+| Plan | Customers contacted | Net profit, test set (1,409 customers) | Net profit, scaled per 1,000 customers |
+|---|---|---|---|
+| **Expected profit above zero** | 268 (19.0%) | **$4,988** | **$3,540** |
+| Same number, highest churn risk | 268 (19.0%) | $3,846 | $2,729 |
+| Same number, at random | 268 (19.0%) | -$7,162 | -$5,083 |
+| Everyone | 1,409 (100%) | -$37,655 | -$26,725 |
+
+The scaled column is the test set result multiplied by 1,000 / 1,409. It is not a separate measurement. Net profit is the total for one campaign, earned over the 12 months of value, or about $416 a month for the test set ($295 scaled per 1,000).
+
+![Projected net profit by share of customers contacted](outputs/figures/profit_curve.png)
+
+**Does it hold up against actual churn?** Replacing predicted risk with who really churned gives $5,522 for the test set, or $3,919 scaled per 1,000 (95% interval $2,779 to $5,114). The interval covers the luck of which customers are in the test set, not wrong assumptions. This checks the churn model, not the save rate.
+
+**Ranking by profit beats ranking by risk.** Both plans contact 268 customers, but the profit ranking skips risky customers with small bills. For 28.6% of customers, the bill is too small for the offer to pay off at any churn risk.
+
+### What if the assumptions are wrong?
+
+One assumption changes at a time. All dollars are projected and scaled per 1,000 customers. The last column shows the cost of being wrong: we contact the original 19.0%, then the assumption turns out differently.
+
+| Assumption | Value | Best share to contact | Net profit, best plan | Net profit, original plan |
+|---|---|---|---|---|
+| Base case | | 19.0% | $3,540 | $3,540 |
+| Save rate | 10% | 0.7% | $13 | -$2,985 |
+| | 30% | 27.6% | $11,060 | $10,065 |
+| Offer cost | $25 | 35.0% | $9,965 | $8,295 |
+| | $100 | 0.7% | $26 | -$5,970 |
+| Gross margin | 40% | 11.8% | $1,298 | $930 |
+| | 60% | 23.0% | $6,320 | $6,150 |
+| Months of value | 3 | 0% | $0 | -$6,248 |
+| | 6 | 0.7% | $13 | -$2,985 |
+
+The plan breaks even at a 14.6% save rate, or at 8.7 months of value, with everything else unchanged. Below either one it loses money. The save rate is a guess, so the next step is an experiment, not a rollout.
+
 ## Experiment plan
 
 ## Limitations
