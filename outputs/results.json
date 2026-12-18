@@ -6,5 +6,291 @@
     "blank_total_charges": 11,
     "zero_tenure_customers": 11,
     "zero_tenure_churned": 0
+  },
+  "drivers": {
+    "overall_churn_rate": 0.26537,
+    "month_to_month_share_of_customers": 0.550192,
+    "month_to_month_share_of_churn": 0.8855,
+    "monthly_charges_total": 456116.6,
+    "monthly_charges_of_churned": 139130.85,
+    "by_contract": [
+      {
+        "group": "Month-to-month",
+        "customers": 3875,
+        "churned": 1655,
+        "churn_rate": 0.427097
+      },
+      {
+        "group": "One year",
+        "customers": 1473,
+        "churned": 166,
+        "churn_rate": 0.112695
+      },
+      {
+        "group": "Two year",
+        "customers": 1695,
+        "churned": 48,
+        "churn_rate": 0.028319
+      }
+    ],
+    "by_tenure": [
+      {
+        "group": "0-12 months",
+        "customers": 2186,
+        "churned": 1037,
+        "churn_rate": 0.474382
+      },
+      {
+        "group": "13-24 months",
+        "customers": 1024,
+        "churned": 294,
+        "churn_rate": 0.287109
+      },
+      {
+        "group": "25-48 months",
+        "customers": 1594,
+        "churned": 325,
+        "churn_rate": 0.20389
+      },
+      {
+        "group": "49+ months",
+        "customers": 2239,
+        "churned": 213,
+        "churn_rate": 0.095132
+      }
+    ],
+    "by_payment_method": [
+      {
+        "group": "Bank transfer (automatic)",
+        "customers": 1544,
+        "churned": 258,
+        "churn_rate": 0.167098
+      },
+      {
+        "group": "Credit card (automatic)",
+        "customers": 1522,
+        "churned": 232,
+        "churn_rate": 0.152431
+      },
+      {
+        "group": "Electronic check",
+        "customers": 2365,
+        "churned": 1071,
+        "churn_rate": 0.452854
+      },
+      {
+        "group": "Mailed check",
+        "customers": 1612,
+        "churned": 308,
+        "churn_rate": 0.191067
+      }
+    ],
+    "by_internet_service": [
+      {
+        "group": "DSL",
+        "customers": 2421,
+        "churned": 459,
+        "churn_rate": 0.189591
+      },
+      {
+        "group": "Fiber optic",
+        "customers": 3096,
+        "churned": 1297,
+        "churn_rate": 0.418928
+      },
+      {
+        "group": "No",
+        "customers": 1526,
+        "churned": 113,
+        "churn_rate": 0.07405
+      }
+    ],
+    "by_tenure_month_to_month": [
+      {
+        "group": "0-12 months",
+        "customers": 1994,
+        "churned": 1024,
+        "churn_rate": 0.513541
+      },
+      {
+        "group": "13-24 months",
+        "customers": 737,
+        "churned": 278,
+        "churn_rate": 0.377205
+      },
+      {
+        "group": "25-48 months",
+        "customers": 802,
+        "churned": 264,
+        "churn_rate": 0.329177
+      },
+      {
+        "group": "49+ months",
+        "customers": 342,
+        "churned": 89,
+        "churn_rate": 0.260234
+      }
+    ],
+    "by_tenure_longer_contract": [
+      {
+        "group": "0-12 months",
+        "customers": 192,
+        "churned": 13,
+        "churn_rate": 0.067708
+      },
+      {
+        "group": "13-24 months",
+        "customers": 287,
+        "churned": 16,
+        "churn_rate": 0.055749
+      },
+      {
+        "group": "25-48 months",
+        "customers": 792,
+        "churned": 61,
+        "churn_rate": 0.07702
+      },
+      {
+        "group": "49+ months",
+        "customers": 1897,
+        "churned": 124,
+        "churn_rate": 0.065366
+      }
+    ],
+    "by_payment_method_month_to_month": [
+      {
+        "group": "Bank transfer (automatic)",
+        "customers": 589,
+        "churned": 201,
+        "churn_rate": 0.341256
+      },
+      {
+        "group": "Credit card (automatic)",
+        "customers": 543,
+        "churned": 178,
+        "churn_rate": 0.327808
+      },
+      {
+        "group": "Electronic check",
+        "customers": 1850,
+        "churned": 994,
+        "churn_rate": 0.537297
+      },
+      {
+        "group": "Mailed check",
+        "customers": 893,
+        "churned": 282,
+        "churn_rate": 0.315789
+      }
+    ],
+    "by_internet_service_month_to_month": [
+      {
+        "group": "DSL",
+        "customers": 1223,
+        "churned": 394,
+        "churn_rate": 0.322159
+      },
+      {
+        "group": "Fiber optic",
+        "customers": 2128,
+        "churned": 1162,
+        "churn_rate": 0.546053
+      },
+      {
+        "group": "No",
+        "customers": 524,
+        "churned": 99,
+        "churn_rate": 0.188931
+      }
+    ],
+    "internet_customers_churn_rate": 0.318289,
+    "by_add_on_count_internet_only": [
+      {
+        "group": "0",
+        "customers": 693,
+        "churned": 362,
+        "churn_rate": 0.522367
+      },
+      {
+        "group": "1",
+        "customers": 966,
+        "churned": 442,
+        "churn_rate": 0.457557
+      },
+      {
+        "group": "2",
+        "customers": 1033,
+        "churned": 370,
+        "churn_rate": 0.35818
+      },
+      {
+        "group": "3",
+        "customers": 1118,
+        "churned": 306,
+        "churn_rate": 0.273703
+      },
+      {
+        "group": "4",
+        "customers": 852,
+        "churned": 190,
+        "churn_rate": 0.223005
+      },
+      {
+        "group": "5",
+        "customers": 571,
+        "churned": 71,
+        "churn_rate": 0.124343
+      },
+      {
+        "group": "6",
+        "customers": 284,
+        "churned": 15,
+        "churn_rate": 0.052817
+      }
+    ],
+    "by_add_on_internet_only": [
+      {
+        "add_on": "Online security",
+        "customers_with": 2019,
+        "customers_without": 3498,
+        "churn_rate_with": 0.146112,
+        "churn_rate_without": 0.417667
+      },
+      {
+        "add_on": "Tech support",
+        "customers_with": 2044,
+        "customers_without": 3473,
+        "churn_rate_with": 0.151663,
+        "churn_rate_without": 0.416355
+      },
+      {
+        "add_on": "Online backup",
+        "customers_with": 2429,
+        "customers_without": 3088,
+        "churn_rate_with": 0.215315,
+        "churn_rate_without": 0.399288
+      },
+      {
+        "add_on": "Device protection",
+        "customers_with": 2422,
+        "customers_without": 3095,
+        "churn_rate_with": 0.225021,
+        "churn_rate_without": 0.391276
+      },
+      {
+        "add_on": "Streaming movies",
+        "customers_with": 2732,
+        "customers_without": 2785,
+        "churn_rate_with": 0.299414,
+        "churn_rate_without": 0.336804
+      },
+      {
+        "add_on": "Streaming TV",
+        "customers_with": 2707,
+        "customers_without": 2810,
+        "churn_rate_with": 0.300702,
+        "churn_rate_without": 0.335231
+      }
+    ]
   }
 }
