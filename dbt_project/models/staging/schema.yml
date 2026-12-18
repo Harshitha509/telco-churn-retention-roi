@@ -1,0 +1,98 @@
+version: 2
+
+sources:
+  - name: raw
+    schema: raw
+    description: The Kaggle CSV loaded as is, every column as text.
+    tables:
+      - name: telco_customers
+
+models:
+  - name: stg_customers
+    description: One row per customer with clean names and types.
+    columns:
+      - name: customer_id
+        description: Unique customer ID.
+        data_tests: [unique, not_null]
+      - name: gender
+        description: Male or Female, as recorded in the raw file.
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ["Male", "Female"]
+      - name: internet_service
+        description: Internet type. "No" means no internet service.
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ["DSL", "Fiber optic", "No"]
+      - name: contract
+        description: Contract length.
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ["Month-to-month", "One year", "Two year"]
+      - name: payment_method
+        description: How the customer pays. "(automatic)" marks auto-pay.
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values:
+                  - "Electronic check"
+                  - "Mailed check"
+                  - "Bank transfer (automatic)"
+                  - "Credit card (automatic)"
+      - name: tenure_months
+        description: Months with the company. 0 means not billed yet.
+        data_tests: [not_null]
+      - name: monthly_charges
+        description: Current monthly bill in dollars.
+        data_tests: [not_null]
+      - name: total_charges
+        description: Total billed to date in dollars. Blank in the raw file for tenure 0, set to 0 here.
+        data_tests: [not_null]
+      - name: churned
+        description: >
+          True if the customer left within the last month, per the Kaggle description.
+          IBM's own data dictionary says "this quarter" instead. See the README.
+        data_tests: [not_null]
+      - name: is_senior_citizen
+        description: Customer is a senior citizen (1/0 in the raw file).
+        data_tests: [not_null]
+      - name: has_partner
+        description: Customer has a partner.
+        data_tests: [not_null]
+      - name: has_dependents
+        description: Customer has dependents.
+        data_tests: [not_null]
+      - name: has_phone_service
+        description: Customer has phone service.
+        data_tests: [not_null]
+      - name: has_multiple_lines
+        description: Customer has more than one phone line. False if no phone service.
+        data_tests: [not_null]
+      - name: has_online_security
+        description: Online security add-on. False if no internet service.
+        data_tests: [not_null]
+      - name: has_online_backup
+        description: Online backup add-on. False if no internet service.
+        data_tests: [not_null]
+      - name: has_device_protection
+        description: Device protection add-on. False if no internet service.
+        data_tests: [not_null]
+      - name: has_tech_support
+        description: Tech support add-on. False if no internet service.
+        data_tests: [not_null]
+      - name: has_streaming_tv
+        description: Streams TV. False if no internet service.
+        data_tests: [not_null]
+      - name: has_streaming_movies
+        description: Streams movies. False if no internet service.
+        data_tests: [not_null]
+      - name: has_paperless_billing
+        description: Customer uses paperless billing.
+        data_tests: [not_null]

@@ -1,0 +1,12 @@
+name: telco_churn
+version: "1.0"
+profile: telco_churn
+
+model-paths: [models]
+macro-paths: [macros]
+test-paths: [tests]
+
+models:
+  telco_churn:
+    staging:
+      +materialized: view

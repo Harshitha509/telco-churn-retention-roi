@@ -1,0 +1,9 @@
+# No secrets here: the warehouse is a local DuckDB file.
+# run_pipeline.py sets TELCO_WAREHOUSE to the path in config.yaml.
+telco_churn:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: "{{ env_var('TELCO_WAREHOUSE') }}"
+      threads: 1
