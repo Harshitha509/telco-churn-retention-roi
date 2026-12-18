@@ -29,6 +29,22 @@ A blank `TotalCharges` at any other tenure makes the build fail, so a new data p
 
 **What "churn" means here.** The sources disagree on the time window. The Kaggle description says customers who "left within the last month". [IBM's data dictionary](https://community.ibm.com/community/user/businessanalytics/blogs/steven-macko/2019/07/11/telco-customer-churn-1113) for its version of this 7,043-customer sample says "left the company this quarter", although the same page also says "last month" in places. This project uses the Kaggle definition and treats 26.5% as a monthly rate. That is an assumption, and it is high for a monthly rate. The file has no dates, so it cannot settle the question.
 
+## Churn drivers
+
+Churned customers made up 26.5% of the base and 30.5% of monthly billing ($139,131 of $456,117).
+
+- **Contract is the biggest divide.** Month-to-month customers churn at 42.7%, against 11.3% on one-year and 2.8% on two-year contracts. They are 55.0% of customers but 88.6% of churn.
+- **Tenure matters mainly without a contract.** Month-to-month churn falls from 51.4% in the first year to 26.0% after four years. Customers on a contract stay between 5.6% and 7.7% at every tenure.
+- **Electronic check payers churn at 45.3%**, more than twice any other method. Part of that is contract mix, but among month-to-month customers alone it is still 53.7%, against 31.6% to 34.1% for the rest.
+- **Fiber customers churn at 41.9%, DSL at 19.0%.** The gap holds among month-to-month customers (54.6% against 32.2%). The data does not say whether price, quality or competition is behind it.
+- **The type of add-on matters.** Among internet customers, churn is 14.6% with online security and 41.8% without. Tech support looks similar (15.2% and 41.6%). Streaming TV makes little difference (30.1% and 33.5%).
+
+![Churn rate by tenure, split by contract type](outputs/figures/churn_by_tenure_and_contract.png)
+
+![Churn rate with and without each add-on](outputs/figures/churn_by_add_on_type.png)
+
+These are patterns, not causes. Customers who already plan to stay may be the ones who sign contracts and buy add-ons, so moving someone to a contract would not necessarily cut their risk to 2.8%. More charts are in [outputs/figures](outputs/figures).
+
 ## Model results
 
 ## Targeting ROI
