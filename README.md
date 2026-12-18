@@ -8,13 +8,21 @@ Which telecom customers should get a retention offer, is it worth the money, and
 
 ## Key results
 
-## App
+## Dashboard
+
+An interactive dashboard with a targeting ROI simulator and an experiment calculator. Run it locally with:
+
+```powershell
+streamlit run app/streamlit_app.py
+```
 
 ## Approach
 
 ## Data
 
 Source: [IBM Telco Customer Churn](https://www.kaggle.com/datasets/blastchar/telco-customer-churn) on Kaggle. The raw file is not stored in this repo.
+
+All amounts in this project are in US dollars. The dataset describes customers in California but does not name a currency.
 
 Each row is one customer: demographics, services, contract, billing, and whether they churned.
 
