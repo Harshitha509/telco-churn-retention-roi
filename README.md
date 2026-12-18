@@ -2,6 +2,8 @@
 
 **Only about 1 in 5 customers.** Sending a $50 offer to the right 19.0% is projected to earn $3,540 per 1,000 customers. Sending it to everyone is projected to lose $26,725. Both figures rest on a save rate nobody has measured, so I recommend testing the offer before rolling it out.
 
+**[Open the live dashboard](https://telco-churn-retention-roi.streamlit.app/)** | [Read the decision memo](docs/decision_memo.md)
+
 ## Problem
 
 A telecom company is losing customers and wants to offer some of them a reason to stay. I worked through three questions:
@@ -31,7 +33,7 @@ All amounts are in US dollars. The dataset describes customers in California but
 
 ## Dashboard
 
-You can change the assumptions and watch the answer move.
+You can change the assumptions and watch the answer move: [telco-churn-retention-roi.streamlit.app](https://telco-churn-retention-roi.streamlit.app/). It may take a moment to load.
 
 ![Dashboard overview with churn rate, billing lost and churn by contract](docs/images/overview.png)
 
