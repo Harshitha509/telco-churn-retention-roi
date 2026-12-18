@@ -1,0 +1,26 @@
+# Full pipeline dependencies (Python 3.11+, developed on 3.12).
+# The Streamlit app gets its own smaller list in app/requirements.txt.
+
+# data download
+kaggle==2.2.5
+
+# warehouse + transformations
+duckdb==2.0.1
+dbt-core==1.12.8
+dbt-duckdb==1.12.0
+
+# analysis + modeling
+pandas==3.1.2
+pyarrow==26.0.1
+scikit-learn==1.10.0
+scipy==1.18.1
+statsmodels==0.15.0
+
+# charts + app
+matplotlib==3.11.2
+plotly==7.2.0
+streamlit==1.68.0
+
+# config + tests
+PyYAML==6.0.5
+pytest==9.2.0
