@@ -1,0 +1,62 @@
+# All business assumptions and run settings live here.
+#
+# The dataset has no information on offers, costs or save rates, so every value
+# under "retention_offer" is a PLACEHOLDER ASSUMPTION, not a measured number.
+# Any ROI figure built on them must be labelled as projected.
+
+retention_offer:
+  # Cost of making the offer to one customer, in dollars. Charged for everyone
+  # targeted, including customers who would have stayed anyway.
+  offer_cost: 50
+
+  # Share of would-be churners who stay because of the offer (0 to 1).
+  # This is the least certain input, and the one the A/B test is meant to measure.
+  save_rate: 0.20
+
+  # Months of extra billing we credit to a saved customer.
+  # customer_value = monthly_charges * months_of_value
+  # This is revenue, not profit: the dataset has no margin information.
+  months_of_value: 12
+
+sensitivity:
+  # Alternative values used to check how much the targeting answer moves
+  # if the assumptions above are wrong.
+  save_rates: [0.10, 0.20, 0.30]
+  offer_costs: [25, 50, 100]
+
+model:
+  # Fixed seed so splits and models are reproducible.
+  random_seed: 42
+
+  # Share of customers held out for the final test set.
+  test_size: 0.20
+
+  # Cross-validation folds, run on the training set only.
+  cv_folds: 5
+
+  # "Riskiest X% of customers" cut-offs for precision, recall and lift.
+  top_fractions: [0.10, 0.20, 0.30]
+
+experiment:
+  # False positive rate we accept (two-sided test).
+  alpha: 0.05
+
+  # Chance of detecting the effect if it is really there.
+  power: 0.80
+
+  # Minimum detectable effects to compare: absolute drop in churn rate
+  # (0.05 = 5 percentage points).
+  mde_options: [0.03, 0.05, 0.08]
+
+  # Length of the outcome window for the primary metric, in days.
+  outcome_window_days: 90
+
+  # Seed for the SIMULATED experiment.
+  simulation_seed: 42
+
+paths:
+  raw_csv: data/raw/WA_Fn-UseC_-Telco-Customer-Churn.csv
+  warehouse: warehouse/telco.duckdb
+  results: outputs/results.json
+  figures: outputs/figures
+  app_data: app/data
