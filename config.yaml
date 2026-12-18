@@ -42,6 +42,13 @@ model:
   # "Riskiest X% of customers" cut-offs for precision, recall and lift.
   top_fractions: [0.10, 0.20, 0.30]
 
+  # Gradient boosting replaces logistic regression only if it beats it by at least
+  # this much PR-AUC in cross-validation. Otherwise the simpler model is kept.
+  min_pr_auc_gain: 0.01
+
+  # Recalibration is added only if it lowers cross-validated log loss by this much.
+  min_log_loss_gain: 0.001
+
 experiment:
   # False positive rate we accept (two-sided test).
   alpha: 0.05
