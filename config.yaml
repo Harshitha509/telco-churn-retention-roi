@@ -58,7 +58,12 @@ experiment:
 
   # Minimum detectable effects to compare: absolute drop in churn rate
   # (0.05 = 5 percentage points).
-  mde_options: [0.03, 0.05, 0.08]
+  mde_options: [0.03, 0.05, 0.08, 0.10]
+
+  # The effect that sets the main sample size. Chosen because the offer needs to cut
+  # churn by about 9.6 points in the targeted group to pay for itself, so a test built
+  # to find smaller effects would mostly find effects that lose money.
+  main_mde: 0.10
 
   # Length of the outcome window for the primary metric, in days.
   # 30 days matches the Kaggle description of Churn ("left within the last month"),
