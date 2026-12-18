@@ -1178,5 +1178,96 @@
         "original_plan_backtest_net_scaled_per_1000": 3919.11
       }
     ]
+  },
+  "experiment": {
+    "baseline_churn_rate": 0.675373,
+    "break_even_drop": 0.095656,
+    "assumed_drop": 0.135075,
+    "average_customer_value_projected": 528.38,
+    "segment": {
+      "available_now_scaled": 1340,
+      "new_per_month_scaled": 205
+    },
+    "sample_sizes": [
+      {
+        "mde": 0.03,
+        "is_main": false,
+        "save_rate_equivalent": 0.04442,
+        "per_arm": 3911,
+        "total": 7822,
+        "enrollment_waves": 33,
+        "days_to_result": 990
+      },
+      {
+        "mde": 0.05,
+        "is_main": false,
+        "save_rate_equivalent": 0.074033,
+        "per_arm": 1427,
+        "total": 2854,
+        "enrollment_waves": 9,
+        "days_to_result": 270
+      },
+      {
+        "mde": 0.08,
+        "is_main": false,
+        "save_rate_equivalent": 0.118453,
+        "per_arm": 567,
+        "total": 1134,
+        "enrollment_waves": 1,
+        "days_to_result": 30
+      },
+      {
+        "mde": 0.1,
+        "is_main": true,
+        "save_rate_equivalent": 0.148066,
+        "per_arm": 367,
+        "total": 734,
+        "enrollment_waves": 1,
+        "days_to_result": 30
+      }
+    ],
+    "detectable_drop_if_whole_segment_enrolled": 0.073442,
+    "offer_budget_main_test": 18350,
+    "simulated_test": {
+      "label": "SIMULATED. No real experiment has been run.",
+      "assumed_save_rate": 0.2,
+      "control_customers": 367,
+      "offer_customers": 367,
+      "control_churn_rate": 0.659401,
+      "offer_churn_rate": 0.542234,
+      "drop": 0.117166,
+      "drop_ci_low": 0.046324,
+      "drop_ci_high": 0.186365,
+      "p_value": 0.00119,
+      "offer_cost_per_saved_customer": 426.74,
+      "decision": "ship, if the guardrails hold"
+    },
+    "simulated_ship_chances": [
+      {
+        "true_drop": 0.0,
+        "chance_significant": 0.0247,
+        "chance_ship": 0.0027
+      },
+      {
+        "true_drop": 0.05,
+        "chance_significant": 0.2951,
+        "chance_ship": 0.0936
+      },
+      {
+        "true_drop": 0.095656,
+        "chance_significant": 0.7694,
+        "chance_ship": 0.4898
+      },
+      {
+        "true_drop": 0.1,
+        "chance_significant": 0.8037,
+        "chance_ship": 0.536
+      },
+      {
+        "true_drop": 0.135075,
+        "chance_significant": 0.9639,
+        "chance_ship": 0.8558
+      }
+    ]
   }
 }

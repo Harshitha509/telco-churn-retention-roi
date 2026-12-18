@@ -1,6 +1,7 @@
 """Run the whole project from raw CSV to results with one command.
 
-Built so far: ingest -> dbt -> data summary -> churn drivers -> model -> targeting. Later steps are added as they are built.
+Built so far: ingest -> dbt -> data summary -> churn drivers -> model -> targeting
+-> experiment. Later steps are added as they are built.
 """
 
 import json
@@ -12,6 +13,8 @@ from pathlib import Path
 
 from src.data_summary import summarize_data
 from src.drivers import load_features, save_driver_charts, summarize_drivers
+from src.experiment import design_experiment
+from src.experiment_charts import sample_size_chart
 from src.ingest import load_raw_csv
 from src.model_charts import save_model_charts
 from src.targeting import analyze_targeting, profit_curve
@@ -76,6 +79,13 @@ def main() -> None:
         f"Targeting (PROJECTED): contact {plan['targeted_share']:.1%}, "
         f"net ${plan['expected_net_test_set']:,.0f} on the test set"
     )
+
+    experiment = design_experiment(
+        scored, summary["customers"], config, targeting["break_even_save_rate"]["backtest"]
+    )
+    save_results("experiment", experiment, paths["results"])
+    sample_size_chart(experiment, paths["figures"] / "experiment_sample_size.png")
+    print(f"SIMULATED test decision: {experiment['simulated_test']['decision']}")
 
 
 if __name__ == "__main__":
