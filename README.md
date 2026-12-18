@@ -116,6 +116,18 @@ The plan breaks even at a 14.6% save rate, or at 8.7 months of value, with every
 
 ## Experiment plan
 
+The 20% save rate is a guess, so the recommendation is to test the offer before rolling it out. No real experiment has been run. Full design: [docs/experiment_plan.md](docs/experiment_plan.md).
+
+- **Setup:** customers the model selects are split 50 / 50 at random between the $50 offer and no offer.
+- **Primary metric:** 30-day churn. Guardrails are revenue per customer, offer cost per saved customer, and support tickets.
+- **Sample size:** 367 customers per arm (734 in total) to detect a 10-point drop from a 67.5% baseline, at alpha 0.05 and 80% power. About 1,340 customers would qualify today (scaled up from the test set), so it fits in one wave with results after 30 days.
+- **Why 10 points:** the offer has to cut churn by 9.6 points to pay for itself. Smaller drops would lose money even if they were real.
+- **Decision rule, set in advance:** ship only if the drop is statistically significant, at least 9.6 points, and the guardrails hold.
+
+![Customers needed by effect size](outputs/figures/experiment_sample_size.png)
+
+A **simulated** run of the analysis, which assumes the 20% save rate is true, gives an 11.7-point drop (95% interval 4.6 to 18.6). It shows how the analysis works and is not evidence that the offer works.
+
 ## Limitations
 
 ## How to run
