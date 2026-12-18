@@ -10,3 +10,5 @@ models:
   telco_churn:
     staging:
       +materialized: view
+    marts:
+      +materialized: table

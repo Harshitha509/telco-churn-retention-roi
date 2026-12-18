@@ -1,0 +1,85 @@
+version: 2
+
+models:
+  - name: mart_churn_features
+    description: >
+      One row per customer with the features used for analysis, modeling and targeting.
+      Columns not listed here are passed through unchanged from stg_customers.
+    columns:
+      - name: customer_id
+        description: Unique customer ID.
+        data_tests:
+          - unique
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_customers')
+                field: customer_id
+      - name: tenure_bucket
+        description: >
+          Tenure in four groups: first year, second year, years three and four, and longer.
+          Customers with tenure 0 are in the first group.
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ["0-12 months", "13-24 months", "25-48 months", "49+ months"]
+      - name: add_on_count
+        description: >
+          Number of internet add-ons, 0 to 6: online security, online backup, device
+          protection, tech support, streaming TV, streaming movies. Always 0 without
+          internet service, so compare it among internet customers only.
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: [0, 1, 2, 3, 4, 5, 6]
+                quote: false
+      - name: has_support_services
+        description: Has at least one of online security, online backup, device protection or tech support.
+        data_tests: [not_null]
+      - name: has_streaming
+        description: Streams TV or movies.
+        data_tests: [not_null]
+      - name: is_month_to_month
+        description: On a month-to-month contract, so free to leave at any time.
+        data_tests: [not_null]
+      - name: is_auto_pay
+        description: Pays by automatic bank transfer or credit card.
+        data_tests: [not_null]
+      - name: monthly_charges
+        description: Current monthly bill in dollars.
+        data_tests: [not_null]
+      - name: estimated_customer_value
+        description: >
+          PROJECTED profit in dollars from keeping the customer: monthly_charges x
+          months_of_value x gross_margin, both set in config.yaml. An assumption-based
+          figure, not a measured one. Do not use it as a model feature.
+        data_tests: [not_null]
+      - name: churned
+        description: True if the customer churned. The outcome the model predicts.
+        data_tests: [not_null]
+
+unit_tests:
+  - name: test_feature_logic
+    description: Bucket edges, add-on counts, flags and customer value on hand-checked rows.
+    model: mart_churn_features
+    overrides:
+      vars: {months_of_value: 12, gross_margin: 0.5}
+    given:
+      - input: ref('stg_customers')
+        rows:
+          - {customer_id: a, tenure_months: 0, contract: Month-to-month, payment_method: Electronic check, monthly_charges: 20.00, has_online_security: false, has_online_backup: false, has_device_protection: false, has_tech_support: false, has_streaming_tv: false, has_streaming_movies: false}
+          - {customer_id: b, tenure_months: 12, contract: One year, payment_method: Mailed check, monthly_charges: 50.00, has_online_security: false, has_online_backup: false, has_device_protection: false, has_tech_support: false, has_streaming_tv: true, has_streaming_movies: true}
+          - {customer_id: c, tenure_months: 13, contract: Two year, payment_method: Credit card (automatic), monthly_charges: 60.00, has_online_security: true, has_online_backup: false, has_device_protection: false, has_tech_support: false, has_streaming_tv: false, has_streaming_movies: false}
+          - {customer_id: d, tenure_months: 24, contract: Two year, payment_method: Bank transfer (automatic), monthly_charges: 100.00, has_online_security: true, has_online_backup: true, has_device_protection: true, has_tech_support: true, has_streaming_tv: true, has_streaming_movies: true}
+          - {customer_id: e, tenure_months: 48, contract: One year, payment_method: Mailed check, monthly_charges: 20.00, has_online_security: false, has_online_backup: false, has_device_protection: false, has_tech_support: true, has_streaming_tv: true, has_streaming_movies: false}
+          - {customer_id: f, tenure_months: 49, contract: One year, payment_method: Mailed check, monthly_charges: 20.00, has_online_security: false, has_online_backup: false, has_device_protection: false, has_tech_support: false, has_streaming_tv: false, has_streaming_movies: false}
+    expect:
+      rows:
+        - {customer_id: a, tenure_bucket: 0-12 months, add_on_count: 0, has_support_services: false, has_streaming: false, is_month_to_month: true, is_auto_pay: false, estimated_customer_value: 120.00}
+        - {customer_id: b, tenure_bucket: 0-12 months, add_on_count: 2, has_support_services: false, has_streaming: true, is_month_to_month: false, is_auto_pay: false, estimated_customer_value: 300.00}
+        - {customer_id: c, tenure_bucket: 13-24 months, add_on_count: 1, has_support_services: true, has_streaming: false, is_month_to_month: false, is_auto_pay: true, estimated_customer_value: 360.00}
+        - {customer_id: d, tenure_bucket: 13-24 months, add_on_count: 6, has_support_services: true, has_streaming: true, is_month_to_month: false, is_auto_pay: true, estimated_customer_value: 600.00}
+        - {customer_id: e, tenure_bucket: 25-48 months, add_on_count: 2, has_support_services: true, has_streaming: true, is_month_to_month: false, is_auto_pay: false, estimated_customer_value: 120.00}
+        - {customer_id: f, tenure_bucket: 49+ months, add_on_count: 0, has_support_services: false, has_streaming: false, is_month_to_month: false, is_auto_pay: false, estimated_customer_value: 120.00}

@@ -3,6 +3,7 @@
 Built so far: ingest -> dbt -> data summary. Later steps are added as they are built.
 """
 
+import json
 import os
 import shutil
 import subprocess
@@ -14,14 +15,20 @@ from src.ingest import load_raw_csv
 from src.utils import ROOT, load_config, save_results
 
 
-def run_dbt(warehouse_path: Path) -> None:
-    """Build and test every dbt model. Stops the pipeline if anything fails."""
+def run_dbt(warehouse_path: Path, offer: dict) -> None:
+    """Build and test every dbt model. Stops the pipeline if anything fails.
+
+    The customer value assumptions are passed in from config.yaml, so they are not
+    repeated in the dbt project.
+    """
     dbt_dir = str(ROOT / "dbt_project")
     dbt = shutil.which("dbt", path=str(Path(sys.executable).parent))
     if dbt is None:
         raise RuntimeError("dbt not found next to this Python. Use the project's .venv.")
     command = [dbt, "build"]
     command += ["--project-dir", dbt_dir, "--profiles-dir", dbt_dir]
+    dbt_vars = {name: offer[name] for name in ("months_of_value", "gross_margin")}
+    command += ["--vars", json.dumps(dbt_vars)]
     env = {**os.environ, "TELCO_WAREHOUSE": str(warehouse_path)}
     subprocess.run(command, check=True, env=env, cwd=ROOT)
 
@@ -33,7 +40,7 @@ def main() -> None:
     rows = load_raw_csv(paths["raw_csv"], paths["warehouse"])
     print(f"Loaded {rows:,} raw rows", flush=True)
 
-    run_dbt(paths["warehouse"])
+    run_dbt(paths["warehouse"], config["retention_offer"])
 
     summary = summarize_data(paths["warehouse"])
     save_results("data", summary, paths["results"])
