@@ -17,7 +17,7 @@ retention_offer:
   months_of_value: 12
 
   # Share of each billed dollar left after the cost of serving the customer (0 to 1).
-  # Turns revenue into profit:
+  # A labelled assumption, not a sourced figure. Turns revenue into profit:
   # customer_value = monthly_charges * months_of_value * gross_margin
   gross_margin: 0.50
 
@@ -26,6 +26,8 @@ sensitivity:
   # if the assumptions above are wrong.
   save_rates: [0.10, 0.20, 0.30]
   offer_costs: [25, 50, 100]
+  gross_margins: [0.40, 0.50, 0.60]
+  months_of_value: [3, 6, 12]
 
 model:
   # Fixed seed so splits and models are reproducible.
